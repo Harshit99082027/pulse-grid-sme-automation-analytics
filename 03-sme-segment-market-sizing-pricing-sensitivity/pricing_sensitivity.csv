@@ -1,0 +1,37 @@
+data_type,segment,price_inr_per_month,price_decay_factor,trial_to_paid_conversion_pct,simulated_customers_per_year,simulated_arr_inr_crore
+simulated,Retail and trading,1499,0.9,21.2,336.0,0.6
+simulated,Retail and trading,2499,0.9,16.9,268.0,0.8
+simulated,Retail and trading,3999,0.9,12.0,191.0,0.92
+simulated,Retail and trading,4999,0.9,9.6,153.0,0.92
+simulated,Retail and trading,5999,0.9,7.7,122.0,0.88
+simulated,Retail and trading,8999,0.9,3.9,62.0,0.67
+simulated,Manufacturing,1499,0.9,24.6,216.0,0.39
+simulated,Manufacturing,2499,0.9,21.1,186.0,0.56
+simulated,Manufacturing,3999,0.9,16.9,148.0,0.71
+simulated,Manufacturing,4999,0.9,14.5,128.0,0.77
+simulated,Manufacturing,5999,0.9,12.5,110.0,0.79
+simulated,Manufacturing,8999,0.9,8.0,70.0,0.76
+simulated,Professional services,1499,1.3,28.5,433.0,0.78
+simulated,Professional services,2499,1.3,21.9,334.0,1.0
+simulated,Professional services,3999,1.3,14.9,226.0,1.09
+simulated,Professional services,4999,1.3,11.4,174.0,1.05
+simulated,Professional services,5999,1.3,8.8,134.0,0.97
+simulated,Professional services,8999,1.3,4.0,62.0,0.67
+simulated,Healthcare clinics,1499,1.3,28.0,136.0,0.24
+simulated,Healthcare clinics,2499,1.3,20.9,102.0,0.31
+simulated,Healthcare clinics,3999,1.3,13.6,66.0,0.32
+simulated,Healthcare clinics,4999,1.3,10.2,50.0,0.3
+simulated,Healthcare clinics,5999,1.3,7.6,37.0,0.27
+simulated,Healthcare clinics,8999,1.3,3.2,16.0,0.17
+simulated,Logistics,1499,0.9,23.8,115.0,0.21
+simulated,Logistics,2499,0.9,20.2,97.0,0.29
+simulated,Logistics,3999,0.9,15.8,76.0,0.37
+simulated,Logistics,4999,0.9,13.4,65.0,0.39
+simulated,Logistics,5999,0.9,11.4,55.0,0.4
+simulated,Logistics,8999,0.9,7.0,34.0,0.36
+simulated,Education institutes,1499,1.3,23.1,121.0,0.22
+simulated,Education institutes,2499,1.3,15.9,83.0,0.25
+simulated,Education institutes,3999,1.3,9.1,48.0,0.23
+simulated,Education institutes,4999,1.3,6.3,33.0,0.2
+simulated,Education institutes,5999,1.3,4.3,23.0,0.16
+simulated,Education institutes,8999,1.3,1.4,7.0,0.08

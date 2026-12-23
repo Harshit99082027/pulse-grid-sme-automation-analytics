@@ -1,0 +1,8 @@
+data_type,stage,median_days,p90_days,share_of_total_cycle_pct
+simulated,Integration,11.0,23,27.1
+simulated,Data access,9.0,19,22.0
+simulated,UAT,5.0,11,13.2
+simulated,Proposal,5.0,9,11.7
+simulated,Contracting,5.0,9,11.2
+simulated,Discovery,4.0,8,10.3
+simulated,Go-live,2.0,3,4.4

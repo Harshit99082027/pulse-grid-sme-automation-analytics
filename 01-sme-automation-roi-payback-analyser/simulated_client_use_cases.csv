@@ -1,0 +1,481 @@
+record_id,data_type,segment,employees,use_case,monthly_volume,manual_minutes_per_task,automation_coverage_pct,loaded_hourly_cost_inr,implementation_fee_inr,monthly_platform_fee_inr,hours_saved_per_month,gross_monthly_saving_inr,net_monthly_saving_inr,payback_months,roi_12m_pct,cost_per_automated_workflow_inr,payback_under_6m
+SIM-0001,simulated,Education institutes,8,Sales reporting,170,32.69,76.4,578.0,18098.0,4028.0,70.7,42614.0,38586.0,0.47,2458.5,42.65,1
+SIM-0002,simulated,Professional services,40,Inventory reconciliation,146,11.17,80.2,271.0,49686.0,10567.0,21.8,7069.0,-3498.0,,-184.5,125.67,0
+SIM-0003,simulated,Retail and trading,140,Invoice processing,881,8.66,77.0,339.0,59490.0,7576.0,98.0,36080.0,28504.0,2.09,475.0,18.46,1
+SIM-0004,simulated,Education institutes,12,Sales reporting,149,20.07,84.2,437.0,25771.0,5389.0,42.0,19297.0,13907.0,1.85,547.6,60.09,1
+SIM-0005,simulated,Education institutes,18,Invoice processing,171,9.43,91.3,322.0,55545.0,8821.0,24.5,8480.0,-341.0,,-107.4,86.17,0
+SIM-0006,simulated,Healthcare clinics,18,Support ticket triage,1062,4.16,74.0,346.0,33577.0,5027.0,54.5,22936.0,17909.0,1.87,540.1,9.96,1
+SIM-0007,simulated,Healthcare clinics,18,Inventory reconciliation,666,13.82,83.5,320.0,39324.0,7669.0,128.0,45787.0,38118.0,1.03,1063.2,19.69,1
+SIM-0008,simulated,Logistics,140,Lead follow-up and CRM,711,3.66,80.4,495.0,29787.0,5982.0,34.9,22834.0,16852.0,1.77,578.9,14.8,1
+SIM-0009,simulated,Education institutes,140,Lead follow-up and CRM,334,5.4,80.4,381.0,35206.0,4691.0,24.2,11301.0,6611.0,5.33,125.3,28.41,1
+SIM-0010,simulated,Healthcare clinics,8,Payroll and HR operations,103,13.95,80.5,459.0,30242.0,5347.0,19.3,9093.0,3746.0,8.07,48.6,94.83,0
+SIM-0011,simulated,Professional services,25,Inventory reconciliation,171,11.75,84.2,299.0,33315.0,10465.0,28.2,9206.0,-1258.0,,-145.3,91.95,0
+SIM-0012,simulated,Logistics,90,Lead follow-up and CRM,294,6.09,75.5,369.0,49302.0,6048.0,22.5,10747.0,4699.0,10.49,14.4,45.74,0
+SIM-0013,simulated,Education institutes,60,Payroll and HR operations,90,14.16,82.7,365.0,30225.0,9300.0,17.6,6711.0,-2590.0,,-202.8,158.8,0
+SIM-0014,simulated,Healthcare clinics,40,Support ticket triage,1821,3.81,75.8,340.0,25600.0,9791.0,87.8,38211.0,28420.0,0.9,1232.2,8.64,1
+SIM-0015,simulated,Logistics,40,Support ticket triage,522,4.13,62.4,321.0,22795.0,5644.0,22.4,9382.0,3738.0,6.1,96.8,23.15,0
+SIM-0016,simulated,Retail and trading,140,Lead follow-up and CRM,1370,5.81,79.7,350.0,46764.0,5046.0,105.7,53103.0,48057.0,0.97,1133.2,8.19,1
+SIM-0017,simulated,Professional services,12,Invoice processing,788,6.7,87.1,340.0,32531.0,8304.0,76.7,28790.0,20486.0,1.59,655.7,16.05,1
+SIM-0018,simulated,Education institutes,40,Inventory reconciliation,440,11.62,82.3,270.0,35500.0,6533.0,70.1,20588.0,14056.0,2.53,375.1,26.22,1
+SIM-0019,simulated,Education institutes,12,Invoice processing,320,5.57,90.8,320.0,31404.0,5461.0,27.0,9885.0,4424.0,7.1,69.1,27.81,0
+SIM-0020,simulated,Retail and trading,140,Support ticket triage,878,5.65,72.1,307.0,27592.0,9813.0,59.7,24403.0,14590.0,1.89,534.5,19.12,1
+SIM-0021,simulated,Healthcare clinics,25,Inventory reconciliation,344,8.97,82.3,279.0,30328.0,8612.0,42.3,14705.0,6093.0,4.98,141.1,39.33,1
+SIM-0022,simulated,Professional services,40,Inventory reconciliation,263,8.83,73.2,314.0,33895.0,6958.0,28.4,11134.0,4176.0,8.12,47.8,50.81,0
+SIM-0023,simulated,Retail and trading,140,Sales reporting,43,28.04,86.0,588.0,35866.0,7132.0,17.3,10538.0,3406.0,10.53,14.0,273.69,0
+SIM-0024,simulated,Manufacturing,12,Invoice processing,644,5.99,72.8,311.0,46971.0,7232.0,46.8,18162.0,10929.0,4.3,179.2,23.79,1
+SIM-0025,simulated,Healthcare clinics,60,Sales reporting,132,39.58,80.7,450.0,42479.0,7445.0,70.3,32275.0,24830.0,1.71,601.4,103.08,1
+SIM-0026,simulated,Logistics,40,Sales reporting,46,37.3,85.3,618.0,23807.0,6419.0,24.4,15476.0,9057.0,2.63,356.5,214.2,1
+SIM-0027,simulated,Education institutes,8,Support ticket triage,1833,5.13,66.1,398.0,49852.0,5958.0,103.7,50105.0,44146.0,1.13,962.7,8.35,1
+SIM-0028,simulated,Manufacturing,25,Payroll and HR operations,276,8.88,68.1,417.0,40340.0,7445.0,27.8,12913.0,5468.0,7.38,62.7,57.53,0
+SIM-0029,simulated,Education institutes,12,Payroll and HR operations,114,11.66,74.7,399.0,25694.0,7259.0,16.6,7094.0,-165.0,,-107.7,110.32,0
+SIM-0030,simulated,Education institutes,18,Invoice processing,355,5.01,90.9,406.0,58619.0,6869.0,26.9,12847.0,5977.0,9.81,22.4,36.44,0
+SIM-0031,simulated,Retail and trading,140,Support ticket triage,886,4.95,63.5,282.0,26984.0,4560.0,46.4,17785.0,13225.0,2.04,488.1,12.11,1
+SIM-0032,simulated,Manufacturing,12,Support ticket triage,581,5.51,70.1,364.0,27202.0,7003.0,37.4,17104.0,10101.0,2.69,345.6,22.75,1
+SIM-0033,simulated,Professional services,12,Payroll and HR operations,345,16.44,82.3,427.0,51416.0,7976.0,77.8,35185.0,27209.0,1.89,535.0,43.2,1
+SIM-0034,simulated,Retail and trading,18,Invoice processing,376,8.35,85.2,350.0,42218.0,5635.0,44.6,17005.0,11370.0,3.71,223.2,28.57,1
+SIM-0035,simulated,Professional services,60,Sales reporting,52,43.88,81.5,443.0,39032.0,7347.0,31.0,14110.0,6763.0,5.77,107.9,250.14,1
+SIM-0036,simulated,Logistics,18,Payroll and HR operations,280,17.56,87.3,457.0,43490.0,6193.0,71.6,34035.0,27841.0,1.56,668.2,40.15,1
+SIM-0037,simulated,Retail and trading,40,Sales reporting,88,22.83,80.0,643.0,44221.0,6369.0,26.8,18057.0,11687.0,3.78,217.2,142.87,1
+SIM-0038,simulated,Professional services,18,Lead follow-up and CRM,627,6.4,80.7,369.0,20179.0,8932.0,54.0,25142.0,16210.0,1.24,864.0,20.98,1
+SIM-0039,simulated,Education institutes,12,Sales reporting,194,34.39,91.0,440.0,33231.0,7978.0,101.2,45869.0,37891.0,0.88,1268.3,60.89,1
+SIM-0040,simulated,Logistics,140,Support ticket triage,1540,5.3,79.8,281.0,42748.0,7641.0,108.6,43231.0,35590.0,1.2,899.1,9.11,1
+SIM-0041,simulated,Healthcare clinics,140,Sales reporting,121,44.28,81.2,554.0,30956.0,4906.0,72.5,40941.0,36034.0,0.86,1296.9,76.19,1
+SIM-0042,simulated,Logistics,12,Payroll and HR operations,293,13.54,86.1,457.0,47198.0,5318.0,57.0,27398.0,22080.0,2.14,461.4,36.66,1
+SIM-0043,simulated,Logistics,90,Sales reporting,188,25.7,75.8,572.0,39360.0,3746.0,61.0,36660.0,32914.0,1.2,903.5,49.31,1
+SIM-0044,simulated,Healthcare clinics,40,Support ticket triage,524,5.44,70.4,444.0,54985.0,6104.0,33.4,17806.0,11703.0,4.7,155.4,28.97,1
+SIM-0045,simulated,Retail and trading,60,Support ticket triage,1250,3.19,66.8,438.0,44208.0,8262.0,44.4,23848.0,15586.0,2.84,323.1,14.3,1
+SIM-0046,simulated,Professional services,12,Sales reporting,199,44.38,94.9,649.0,25943.0,4062.0,139.6,92657.0,88595.0,0.29,3997.9,32.97,1
+SIM-0047,simulated,Logistics,25,Inventory reconciliation,599,10.36,89.6,375.0,66373.0,7239.0,92.7,38071.0,30832.0,2.15,457.4,23.78,1
+SIM-0048,simulated,Professional services,140,Support ticket triage,492,2.75,80.3,385.0,43623.0,5191.0,18.1,9948.0,4757.0,9.17,30.9,22.35,0
+SIM-0049,simulated,Education institutes,8,Lead follow-up and CRM,933,3.32,82.9,485.0,45143.0,7311.0,42.7,26097.0,18787.0,2.4,399.4,14.32,1
+SIM-0050,simulated,Logistics,60,Invoice processing,563,6.52,77.2,420.0,53556.0,7833.0,47.3,23168.0,15335.0,3.49,243.6,28.3,1
+SIM-0051,simulated,Professional services,60,Support ticket triage,831,4.17,82.1,354.0,42634.0,8435.0,47.5,19579.0,11144.0,3.83,213.7,17.57,1
+SIM-0052,simulated,Professional services,90,Inventory reconciliation,510,12.61,84.6,262.0,60858.0,6518.0,90.7,25655.0,19137.0,3.18,277.3,26.85,1
+SIM-0053,simulated,Logistics,8,Lead follow-up and CRM,1347,3.59,66.5,372.0,45571.0,4625.0,53.5,30301.0,25676.0,1.77,576.1,9.41,1
+SIM-0054,simulated,Logistics,60,Support ticket triage,555,2.59,75.7,439.0,22337.0,8841.0,18.1,10122.0,1281.0,17.44,-31.2,25.48,0
+SIM-0055,simulated,Healthcare clinics,25,Inventory reconciliation,391,8.21,82.6,323.0,62750.0,9588.0,44.2,17087.0,7498.0,8.37,43.4,45.86,0
+SIM-0056,simulated,Professional services,40,Inventory reconciliation,649,11.6,72.5,314.0,57806.0,10520.0,91.0,32309.0,21788.0,2.65,352.3,32.59,1
+SIM-0057,simulated,Education institutes,60,Sales reporting,150,39.41,76.8,429.0,22464.0,3871.0,75.7,33501.0,29630.0,0.76,1482.8,49.85,1
+SIM-0058,simulated,Healthcare clinics,12,Lead follow-up and CRM,809,5.36,65.2,473.0,29743.0,6578.0,47.1,29322.0,22744.0,1.31,817.6,17.18,1
+SIM-0059,simulated,Retail and trading,60,Support ticket triage,399,3.18,62.8,434.0,33651.0,4303.0,13.3,7851.0,3548.0,9.49,26.5,28.39,0
+SIM-0060,simulated,Healthcare clinics,12,Invoice processing,495,6.59,87.3,413.0,46441.0,8074.0,47.5,22234.0,14160.0,3.28,265.9,27.64,1
+SIM-0061,simulated,Education institutes,18,Inventory reconciliation,446,10.38,77.9,396.0,39662.0,7529.0,60.1,25856.0,18327.0,2.16,454.5,31.17,1
+SIM-0062,simulated,Healthcare clinics,25,Inventory reconciliation,325,8.72,70.6,287.0,39938.0,5723.0,33.3,11268.0,5544.0,7.2,66.6,39.47,0
+SIM-0063,simulated,Retail and trading,25,Invoice processing,705,7.79,79.4,342.0,42676.0,9376.0,72.7,27228.0,17853.0,2.39,402.0,23.11,1
+SIM-0064,simulated,Education institutes,18,Invoice processing,730,9.09,77.0,377.0,30424.0,8338.0,85.1,36037.0,27699.0,1.1,992.5,19.34,1
+SIM-0065,simulated,Retail and trading,60,Lead follow-up and CRM,729,5.37,80.0,449.0,36886.0,7384.0,52.1,27359.0,19975.0,1.85,549.8,17.94,1
+SIM-0066,simulated,Manufacturing,8,Lead follow-up and CRM,939,3.99,86.2,424.0,28338.0,4519.0,53.9,30966.0,26447.0,1.07,1019.9,8.5,1
+SIM-0067,simulated,Education institutes,8,Sales reporting,45,44.59,81.3,612.0,39172.0,4029.0,27.2,16983.0,12954.0,3.02,296.8,199.48,1
+SIM-0068,simulated,Education institutes,8,Invoice processing,596,7.2,89.1,411.0,58931.0,5494.0,63.8,28165.0,22671.0,2.6,361.6,19.58,1
+SIM-0069,simulated,Manufacturing,40,Inventory reconciliation,529,6.77,89.3,284.0,59095.0,6143.0,53.3,18300.0,12157.0,4.86,146.9,23.42,1
+SIM-0070,simulated,Education institutes,8,Sales reporting,199,32.32,83.1,537.0,44939.0,4592.0,89.0,49018.0,44426.0,1.01,1086.3,50.44,1
+SIM-0071,simulated,Education institutes,18,Sales reporting,43,41.5,75.6,582.0,34189.0,7497.0,22.5,13361.0,5863.0,5.83,105.8,318.24,1
+SIM-0072,simulated,Healthcare clinics,18,Sales reporting,101,42.96,79.9,453.0,28752.0,4621.0,57.8,26869.0,22248.0,1.29,828.5,86.95,1
+SIM-0073,simulated,Professional services,8,Invoice processing,161,6.87,86.5,410.0,48729.0,8901.0,15.9,7276.0,-1624.0,,-140.0,93.09,0
+SIM-0074,simulated,Professional services,12,Sales reporting,129,30.98,76.0,452.0,25398.0,7788.0,50.6,23555.0,15767.0,1.61,645.0,101.05,1
+SIM-0075,simulated,Healthcare clinics,90,Invoice processing,234,6.36,89.5,360.0,44913.0,9249.0,22.2,8781.0,-468.0,,-112.5,62.01,0
+SIM-0076,simulated,Retail and trading,60,Invoice processing,580,9.61,87.7,407.0,26756.0,6336.0,81.5,35433.0,29097.0,0.92,1205.0,16.84,1
+SIM-0077,simulated,Retail and trading,25,Lead follow-up and CRM,900,4.1,72.8,491.0,41604.0,4055.0,44.8,29745.0,25691.0,1.62,641.0,11.48,1
+SIM-0078,simulated,Professional services,90,Lead follow-up and CRM,204,5.5,76.3,327.0,34490.0,7908.0,14.3,6585.0,-1323.0,,-146.0,69.31,0
+SIM-0079,simulated,Manufacturing,25,Lead follow-up and CRM,574,5.8,65.4,450.0,35978.0,6924.0,36.3,19232.0,12309.0,2.92,310.5,26.41,1
+SIM-0080,simulated,Education institutes,60,Inventory reconciliation,411,6.61,71.4,337.0,46735.0,7826.0,32.3,13737.0,5911.0,7.91,51.8,39.92,0
+SIM-0081,simulated,Healthcare clinics,140,Inventory reconciliation,220,6.27,87.9,262.0,49744.0,8820.0,20.2,6920.0,-1900.0,,-145.8,67.03,0
+SIM-0082,simulated,Manufacturing,40,Support ticket triage,577,5.84,70.5,296.0,23285.0,6732.0,39.6,16362.0,9631.0,2.42,396.3,21.31,1
+SIM-0083,simulated,Logistics,60,Lead follow-up and CRM,477,5.63,71.9,400.0,47036.0,5883.0,32.2,18354.0,12471.0,3.77,218.2,28.6,1
+SIM-0084,simulated,Retail and trading,140,Payroll and HR operations,52,11.23,73.4,358.0,46234.0,8502.0,7.1,2686.0,-5816.0,,-251.0,323.56,0
+SIM-0085,simulated,Professional services,18,Lead follow-up and CRM,965,3.58,86.6,411.0,43398.0,5079.0,49.9,29390.0,24310.0,1.79,572.2,10.4,1
+SIM-0086,simulated,Logistics,8,Sales reporting,164,23.6,92.2,576.0,43106.0,5574.0,59.5,35301.0,29728.0,1.45,727.6,60.62,1
+SIM-0087,simulated,Logistics,8,Support ticket triage,1872,4.17,60.7,416.0,41537.0,4203.0,78.9,48506.0,44303.0,0.94,1179.9,6.74,1
+SIM-0088,simulated,Retail and trading,90,Invoice processing,710,7.41,90.1,410.0,25497.0,8691.0,79.0,37275.0,28584.0,0.89,1245.3,16.91,1
+SIM-0089,simulated,Professional services,140,Invoice processing,350,6.48,74.3,287.0,28660.0,8174.0,28.1,9532.0,1358.0,21.1,-43.1,40.6,0
+SIM-0090,simulated,Education institutes,8,Lead follow-up and CRM,1445,3.68,71.1,407.0,30253.0,4411.0,63.1,33224.0,28813.0,1.05,1042.9,6.75,1
+SIM-0091,simulated,Manufacturing,18,Lead follow-up and CRM,731,3.59,65.5,356.0,39005.0,4124.0,28.6,14401.0,10277.0,3.8,216.2,15.41,1
+SIM-0092,simulated,Retail and trading,25,Lead follow-up and CRM,1007,6.45,77.4,479.0,49290.0,6450.0,83.7,45856.0,39405.0,1.25,859.4,13.55,1
+SIM-0093,simulated,Manufacturing,18,Support ticket triage,1983,4.71,70.5,398.0,20002.0,5038.0,109.7,57247.0,52209.0,0.38,3032.2,4.8,1
+SIM-0094,simulated,Logistics,18,Sales reporting,103,42.1,76.6,444.0,32116.0,5936.0,55.3,25385.0,19449.0,1.65,626.7,109.19,1
+SIM-0095,simulated,Manufacturing,60,Invoice processing,381,7.48,75.9,336.0,46516.0,6948.0,36.0,13637.0,6689.0,6.95,72.6,37.43,0
+SIM-0096,simulated,Education institutes,140,Lead follow-up and CRM,1017,4.78,85.7,495.0,24784.0,4741.0,69.4,41986.0,37245.0,0.67,1703.4,7.8,1
+SIM-0097,simulated,Education institutes,90,Invoice processing,797,5.54,75.8,307.0,44407.0,8741.0,55.8,21340.0,12599.0,3.52,240.4,20.59,1
+SIM-0098,simulated,Manufacturing,18,Inventory reconciliation,253,10.87,70.6,274.0,41490.0,6177.0,32.4,10239.0,4062.0,10.21,17.5,53.96,0
+SIM-0099,simulated,Education institutes,90,Payroll and HR operations,189,17.34,80.4,478.0,28073.0,7016.0,43.9,21921.0,14904.0,1.88,537.1,61.56,1
+SIM-0100,simulated,Manufacturing,18,Payroll and HR operations,300,9.32,75.9,468.0,25786.0,9100.0,35.3,17499.0,8400.0,3.07,290.9,49.43,1
+SIM-0101,simulated,Healthcare clinics,18,Sales reporting,40,29.27,82.2,460.0,40550.0,7558.0,16.0,7649.0,91.0,446.14,-97.3,332.63,0
+SIM-0102,simulated,Logistics,60,Sales reporting,183,41.58,89.7,435.0,22062.0,3768.0,113.7,51041.0,47273.0,0.47,2471.3,34.16,1
+SIM-0103,simulated,Healthcare clinics,40,Support ticket triage,383,3.19,73.8,293.0,32242.0,6626.0,15.0,7823.0,1197.0,26.93,-55.4,32.96,0
+SIM-0104,simulated,Retail and trading,140,Inventory reconciliation,483,12.19,72.3,296.0,38085.0,5236.0,71.0,24225.0,18989.0,2.01,498.3,24.07,1
+SIM-0105,simulated,Manufacturing,60,Support ticket triage,1528,3.08,65.0,397.0,43917.0,6170.0,50.9,27394.0,21223.0,2.07,479.9,9.9,1
+SIM-0106,simulated,Logistics,12,Invoice processing,259,8.41,72.8,325.0,32011.0,5184.0,26.5,10173.0,4989.0,6.42,87.0,41.63,0
+SIM-0107,simulated,Manufacturing,25,Invoice processing,812,9.41,81.5,386.0,31037.0,7823.0,103.8,43911.0,36088.0,0.86,1295.3,15.73,1
+SIM-0108,simulated,Logistics,12,Payroll and HR operations,137,14.93,79.3,347.0,47994.0,8136.0,27.0,9961.0,1826.0,26.29,-54.4,111.72,0
+SIM-0109,simulated,Education institutes,90,Support ticket triage,1160,5.78,73.1,419.0,20981.0,4806.0,81.6,40910.0,36103.0,0.58,1964.9,7.73,1
+SIM-0110,simulated,Manufacturing,140,Invoice processing,803,7.25,87.8,360.0,53236.0,5797.0,85.2,35977.0,30180.0,1.76,580.3,14.51,1
+SIM-0111,simulated,Healthcare clinics,40,Payroll and HR operations,214,17.3,75.3,415.0,50522.0,8324.0,46.4,19895.0,11571.0,4.37,174.8,77.83,1
+SIM-0112,simulated,Logistics,90,Invoice processing,505,8.07,73.4,361.0,29188.0,6987.0,49.8,19860.0,12874.0,2.27,429.3,25.42,1
+SIM-0113,simulated,Retail and trading,140,Invoice processing,342,6.43,75.2,384.0,50685.0,9832.0,27.6,11979.0,2147.0,23.61,-49.2,54.65,0
+SIM-0114,simulated,Education institutes,25,Lead follow-up and CRM,864,4.79,70.5,440.0,21322.0,4164.0,48.6,27245.0,23081.0,0.92,1199.0,9.75,1
+SIM-0115,simulated,Logistics,140,Sales reporting,175,41.68,88.6,604.0,33240.0,4335.0,107.7,66409.0,62074.0,0.54,2141.0,45.81,1
+SIM-0116,simulated,Retail and trading,8,Inventory reconciliation,742,12.91,85.6,273.0,50976.0,9634.0,136.7,41433.0,31798.0,1.6,648.6,21.85,1
+SIM-0117,simulated,Professional services,25,Inventory reconciliation,235,12.73,86.8,311.0,41563.0,10179.0,43.3,14775.0,4596.0,9.04,32.7,66.86,0
+SIM-0118,simulated,Retail and trading,90,Inventory reconciliation,477,10.02,71.7,323.0,63574.0,7702.0,57.1,20848.0,13146.0,4.84,148.1,38.01,1
+SIM-0119,simulated,Logistics,60,Payroll and HR operations,67,8.01,81.4,500.0,48010.0,7072.0,7.3,3928.0,-3144.0,,-178.6,203.11,0
+SIM-0120,simulated,Education institutes,12,Lead follow-up and CRM,336,6.56,81.5,405.0,44423.0,5111.0,30.0,15521.0,10409.0,4.27,181.2,32.18,1
+SIM-0121,simulated,Professional services,12,Sales reporting,165,27.37,77.9,598.0,23598.0,7398.0,58.6,36582.0,29184.0,0.81,1384.1,72.89,1
+SIM-0122,simulated,Education institutes,40,Payroll and HR operations,312,14.01,87.2,517.0,27236.0,6332.0,63.5,34223.0,27891.0,0.98,1128.9,31.61,1
+SIM-0123,simulated,Manufacturing,140,Support ticket triage,1568,3.42,65.3,427.0,31637.0,8269.0,58.4,30019.0,21751.0,1.45,725.0,10.65,1
+SIM-0124,simulated,Education institutes,25,Support ticket triage,1572,4.63,79.2,422.0,32069.0,4091.0,96.1,48243.0,44152.0,0.73,1552.1,5.43,1
+SIM-0125,simulated,Professional services,90,Invoice processing,664,9.25,86.5,420.0,48927.0,7756.0,88.6,41453.0,33697.0,1.45,726.5,20.6,1
+SIM-0126,simulated,Manufacturing,12,Sales reporting,199,33.03,76.5,531.0,43404.0,5336.0,83.8,45694.0,40357.0,1.08,1015.8,58.79,1
+SIM-0127,simulated,Retail and trading,90,Payroll and HR operations,216,15.35,72.5,506.0,36460.0,5499.0,40.1,21517.0,16018.0,2.28,427.2,54.54,1
+SIM-0128,simulated,Logistics,60,Sales reporting,161,30.31,88.4,382.0,35676.0,4958.0,71.9,28786.0,23828.0,1.5,701.5,55.71,1
+SIM-0129,simulated,Manufacturing,60,Payroll and HR operations,114,17.7,78.6,442.0,39392.0,9223.0,26.4,12071.0,2848.0,13.83,-13.2,139.59,0
+SIM-0130,simulated,Manufacturing,12,Invoice processing,607,7.56,83.8,348.0,33541.0,9585.0,64.1,25433.0,15848.0,2.12,467.0,24.35,1
+SIM-0131,simulated,Retail and trading,8,Inventory reconciliation,641,12.15,90.0,299.0,44217.0,9966.0,116.7,39028.0,29062.0,1.52,688.7,23.67,1
+SIM-0132,simulated,Education institutes,18,Lead follow-up and CRM,323,3.22,79.8,431.0,36040.0,5619.0,13.8,7567.0,1948.0,18.5,-35.1,33.46,0
+SIM-0133,simulated,Professional services,140,Sales reporting,166,31.79,77.2,506.0,18968.0,3513.0,67.9,35110.0,31597.0,0.6,1899.0,39.77,1
+SIM-0134,simulated,Healthcare clinics,90,Lead follow-up and CRM,341,3.17,83.7,468.0,20860.0,6901.0,15.1,9967.0,3066.0,6.8,76.3,30.26,0
+SIM-0135,simulated,Education institutes,12,Invoice processing,166,8.28,91.0,388.0,52475.0,8095.0,20.9,8868.0,773.0,67.9,-82.3,82.53,0
+SIM-0136,simulated,Professional services,90,Support ticket triage,1143,3.02,63.6,349.0,50143.0,5898.0,36.6,21397.0,15499.0,3.24,270.9,13.86,1
+SIM-0137,simulated,Manufacturing,140,Support ticket triage,1987,2.91,77.7,341.0,54481.0,7440.0,75.0,40411.0,32971.0,1.65,626.2,7.76,1
+SIM-0138,simulated,Manufacturing,40,Payroll and HR operations,124,9.27,79.7,322.0,35963.0,6272.0,15.3,5577.0,-695.0,,-123.2,93.8,0
+SIM-0139,simulated,Education institutes,60,Invoice processing,800,9.36,88.2,376.0,59816.0,7059.0,110.1,45190.0,38131.0,1.57,665.0,17.07,1
+SIM-0140,simulated,Retail and trading,60,Support ticket triage,1115,3.54,65.9,389.0,46757.0,4691.0,43.3,19643.0,14952.0,3.13,283.7,11.69,1
+SIM-0141,simulated,Healthcare clinics,12,Invoice processing,285,6.39,81.1,375.0,51571.0,7432.0,24.6,10205.0,2772.0,18.6,-35.5,50.76,0
+SIM-0142,simulated,Logistics,140,Invoice processing,314,6.12,84.7,416.0,53352.0,7439.0,27.1,12220.0,4781.0,11.16,7.5,44.7,0
+SIM-0143,simulated,Logistics,40,Sales reporting,94,21.96,88.7,464.0,25822.0,3552.0,30.5,14992.0,11441.0,2.26,431.7,68.39,1
+SIM-0144,simulated,Professional services,60,Payroll and HR operations,70,13.66,86.9,378.0,53463.0,4927.0,13.9,5587.0,660.0,81.01,-85.2,154.21,0
+SIM-0145,simulated,Logistics,25,Inventory reconciliation,669,13.21,73.0,379.0,63210.0,7757.0,107.6,45241.0,37483.0,1.69,611.6,26.67,1
+SIM-0146,simulated,Logistics,18,Invoice processing,303,9.74,76.5,313.0,29660.0,6492.0,37.6,13345.0,6852.0,4.33,177.2,38.7,1
+SIM-0147,simulated,Logistics,40,Inventory reconciliation,689,13.72,82.4,380.0,36414.0,7011.0,129.9,54837.0,47825.0,0.76,1476.1,17.68,1
+SIM-0148,simulated,Professional services,18,Invoice processing,177,6.18,78.2,400.0,40896.0,9813.0,14.3,6489.0,-3324.0,,-197.5,95.5,0
+SIM-0149,simulated,Professional services,12,Inventory reconciliation,767,11.6,86.6,266.0,54350.0,8832.0,128.4,40153.0,31321.0,1.74,591.5,20.12,1
+SIM-0150,simulated,Manufacturing,25,Inventory reconciliation,697,13.28,70.3,305.0,33326.0,9509.0,108.5,36818.0,27309.0,1.22,883.3,25.08,1
+SIM-0151,simulated,Education institutes,90,Sales reporting,168,29.81,80.9,402.0,19858.0,4618.0,67.6,28792.0,24174.0,0.82,1360.8,46.14,1
+SIM-0152,simulated,Logistics,8,Support ticket triage,1013,5.58,61.0,336.0,27567.0,7497.0,57.5,23855.0,16358.0,1.69,612.1,15.86,1
+SIM-0153,simulated,Retail and trading,90,Lead follow-up and CRM,1069,5.15,70.7,301.0,22219.0,7148.0,64.8,28584.0,21435.0,1.04,1057.7,11.92,1
+SIM-0154,simulated,Logistics,60,Support ticket triage,1178,5.45,68.7,423.0,23568.0,8991.0,73.6,37194.0,28202.0,0.84,1336.0,13.53,1
+SIM-0155,simulated,Retail and trading,12,Inventory reconciliation,542,13.88,86.9,282.0,61101.0,5011.0,108.9,33113.0,28102.0,2.17,451.9,21.46,1
+SIM-0156,simulated,Professional services,40,Lead follow-up and CRM,478,6.37,72.6,312.0,35932.0,5310.0,36.8,15645.0,10335.0,3.48,245.2,23.93,1
+SIM-0157,simulated,Healthcare clinics,40,Support ticket triage,1536,5.59,79.7,434.0,30587.0,9599.0,114.1,60558.0,50959.0,0.6,1899.2,9.93,1
+SIM-0158,simulated,Retail and trading,90,Sales reporting,95,36.11,77.9,634.0,20858.0,7102.0,44.5,29180.0,22078.0,0.94,1170.2,119.52,1
+SIM-0159,simulated,Logistics,12,Inventory reconciliation,248,7.88,83.2,345.0,34177.0,5472.0,27.1,10565.0,5093.0,6.71,78.8,40.32,0
+SIM-0160,simulated,Logistics,60,Lead follow-up and CRM,267,5.41,68.0,463.0,34958.0,5942.0,16.4,10283.0,4341.0,8.05,49.0,48.76,0
+SIM-0161,simulated,Retail and trading,25,Inventory reconciliation,526,8.41,76.9,336.0,30650.0,10496.0,56.7,21340.0,10844.0,2.83,324.6,32.28,1
+SIM-0162,simulated,Manufacturing,90,Lead follow-up and CRM,750,3.1,67.5,321.0,49698.0,7306.0,26.1,14279.0,6973.0,7.13,68.4,22.61,0
+SIM-0163,simulated,Retail and trading,140,Inventory reconciliation,163,11.36,76.7,290.0,52894.0,9732.0,23.7,7695.0,-2037.0,,-146.2,113.06,0
+SIM-0164,simulated,Manufacturing,18,Payroll and HR operations,192,14.65,76.5,332.0,35751.0,5438.0,35.9,12973.0,7535.0,4.74,152.9,57.32,1
+SIM-0165,simulated,Education institutes,60,Inventory reconciliation,676,9.7,76.4,323.0,43973.0,9021.0,83.5,30784.0,21763.0,2.02,493.9,24.57,1
+SIM-0166,simulated,Professional services,8,Sales reporting,54,23.0,76.2,438.0,38988.0,6603.0,15.8,7448.0,845.0,46.15,-74.0,239.58,0
+SIM-0167,simulated,Professional services,90,Invoice processing,240,7.03,78.2,305.0,25800.0,6327.0,22.0,8198.0,1871.0,13.79,-13.0,45.17,0
+SIM-0168,simulated,Logistics,25,Sales reporting,102,27.82,92.6,584.0,42219.0,5623.0,43.8,26224.0,20601.0,2.05,485.6,96.81,1
+SIM-0169,simulated,Retail and trading,25,Sales reporting,155,22.87,85.7,474.0,37403.0,6808.0,50.6,25739.0,18932.0,1.98,507.4,74.68,1
+SIM-0170,simulated,Manufacturing,60,Support ticket triage,1748,2.66,71.9,290.0,40936.0,9033.0,55.7,24380.0,15347.0,2.67,349.9,9.91,1
+SIM-0171,simulated,Retail and trading,8,Support ticket triage,856,3.95,83.8,366.0,48410.0,7341.0,47.2,22480.0,15139.0,3.2,275.3,15.87,1
+SIM-0172,simulated,Education institutes,90,Inventory reconciliation,403,12.9,72.3,280.0,68218.0,9600.0,62.6,19889.0,10289.0,6.63,81.0,52.49,0
+SIM-0173,simulated,Logistics,25,Sales reporting,93,36.98,76.5,558.0,30621.0,3995.0,43.9,25115.0,21120.0,1.45,727.7,91.98,1
+SIM-0174,simulated,Manufacturing,90,Sales reporting,30,24.05,94.0,414.0,23110.0,4309.0,11.3,4813.0,504.0,45.86,-73.8,220.96,0
+SIM-0175,simulated,Professional services,40,Invoice processing,848,8.69,87.5,310.0,30086.0,7023.0,107.4,35907.0,28884.0,1.04,1052.1,12.84,1
+SIM-0176,simulated,Education institutes,12,Payroll and HR operations,331,15.83,72.3,433.0,25072.0,7415.0,63.2,28687.0,21273.0,1.18,918.2,39.69,1
+SIM-0177,simulated,Manufacturing,12,Support ticket triage,1608,4.65,73.2,421.0,50169.0,7415.0,91.3,46080.0,38665.0,1.3,824.8,9.85,1
+SIM-0178,simulated,Healthcare clinics,90,Payroll and HR operations,197,15.73,69.3,387.0,39333.0,6156.0,35.8,14726.0,8569.0,4.59,161.4,69.1,1
+SIM-0179,simulated,Logistics,25,Lead follow-up and CRM,558,6.92,86.4,416.0,47656.0,4608.0,55.6,27648.0,23040.0,2.07,480.2,17.79,1
+SIM-0180,simulated,Logistics,90,Lead follow-up and CRM,1342,5.92,87.8,354.0,33999.0,7030.0,116.1,49349.0,42319.0,0.8,1393.7,8.37,1
+SIM-0181,simulated,Logistics,60,Lead follow-up and CRM,662,5.23,80.8,397.0,34511.0,7202.0,46.6,26258.0,19056.0,1.81,562.6,18.85,1
+SIM-0182,simulated,Logistics,60,Invoice processing,513,9.45,81.9,405.0,52622.0,7944.0,66.2,29558.0,21614.0,2.43,392.9,29.34,1
+SIM-0183,simulated,Education institutes,12,Support ticket triage,427,5.55,81.2,448.0,52126.0,6652.0,32.1,16128.0,9476.0,5.5,118.1,31.72,1
+SIM-0184,simulated,Retail and trading,140,Lead follow-up and CRM,438,3.58,83.0,444.0,21864.0,6422.0,21.7,12138.0,5716.0,3.83,213.7,22.66,1
+SIM-0185,simulated,Retail and trading,8,Payroll and HR operations,70,16.16,74.1,349.0,43031.0,7017.0,14.0,5136.0,-1882.0,,-152.5,204.48,0
+SIM-0186,simulated,Healthcare clinics,40,Support ticket triage,716,4.74,83.1,443.0,35182.0,4887.0,47.0,25429.0,20542.0,1.71,600.6,13.15,1
+SIM-0187,simulated,Retail and trading,60,Lead follow-up and CRM,596,3.63,71.8,334.0,29637.0,5584.0,25.9,11959.0,6376.0,4.65,158.2,18.83,1
+SIM-0188,simulated,Professional services,90,Support ticket triage,1993,2.55,64.6,306.0,24522.0,8144.0,54.7,27659.0,19515.0,1.26,855.0,7.91,1
+SIM-0189,simulated,Manufacturing,40,Inventory reconciliation,771,8.0,85.5,344.0,39387.0,7615.0,87.8,37185.0,29570.0,1.33,800.9,16.54,1
+SIM-0190,simulated,Education institutes,25,Sales reporting,35,27.15,83.2,540.0,42906.0,4023.0,13.2,7316.0,3293.0,13.03,-7.9,260.88,0
+SIM-0191,simulated,Education institutes,25,Sales reporting,74,32.43,80.7,594.0,16476.0,3568.0,32.3,19876.0,16308.0,1.01,1087.8,82.72,1
+SIM-0192,simulated,Retail and trading,25,Support ticket triage,1264,5.06,74.8,429.0,30788.0,9698.0,79.8,43579.0,33881.0,0.91,1220.6,12.98,1
+SIM-0193,simulated,Healthcare clinics,40,Lead follow-up and CRM,236,3.88,70.3,445.0,29703.0,4976.0,10.7,6103.0,1127.0,26.36,-54.5,44.91,0
+SIM-0194,simulated,Retail and trading,12,Payroll and HR operations,165,9.44,84.1,412.0,46383.0,9217.0,21.8,9440.0,223.0,207.78,-94.2,94.24,0
+SIM-0195,simulated,Manufacturing,18,Inventory reconciliation,647,12.09,88.1,312.0,60903.0,6662.0,114.9,40524.0,33862.0,1.8,567.2,20.59,1
+SIM-0196,simulated,Professional services,12,Support ticket triage,1526,5.16,69.7,372.0,25765.0,4547.0,91.5,42053.0,37506.0,0.69,1646.9,6.29,1
+SIM-0197,simulated,Education institutes,140,Inventory reconciliation,181,7.62,79.2,302.0,35920.0,8745.0,18.2,6319.0,-2426.0,,-181.1,81.86,0
+SIM-0198,simulated,Logistics,90,Payroll and HR operations,52,14.26,81.7,453.0,35883.0,5613.0,10.1,4736.0,-877.0,,-129.3,202.49,0
+SIM-0199,simulated,Manufacturing,140,Invoice processing,497,6.93,72.4,349.0,28954.0,5307.0,41.6,17313.0,12006.0,2.41,397.6,21.44,1
+SIM-0200,simulated,Retail and trading,90,Inventory reconciliation,607,11.95,81.1,362.0,52035.0,10367.0,98.0,40004.0,29637.0,1.76,583.5,29.88,1
+SIM-0201,simulated,Retail and trading,12,Inventory reconciliation,192,6.78,81.0,393.0,62609.0,8756.0,17.6,8445.0,-311.0,,-106.0,89.9,0
+SIM-0202,simulated,Retail and trading,25,Invoice processing,800,5.76,78.5,414.0,58589.0,6428.0,60.4,30091.0,23663.0,2.48,384.6,18.0,1
+SIM-0203,simulated,Manufacturing,40,Sales reporting,156,37.73,87.0,643.0,22905.0,5972.0,85.4,56466.0,50494.0,0.45,2545.4,58.06,1
+SIM-0204,simulated,Education institutes,140,Invoice processing,260,8.78,83.7,352.0,52215.0,8648.0,31.8,12334.0,3686.0,14.17,-15.3,59.75,0
+SIM-0205,simulated,Healthcare clinics,8,Support ticket triage,658,3.22,81.4,423.0,47197.0,7687.0,28.8,16434.0,8747.0,5.4,122.4,21.68,1
+SIM-0206,simulated,Retail and trading,12,Support ticket triage,1579,4.24,60.6,409.0,42000.0,4613.0,67.7,35545.0,30932.0,1.36,783.8,8.48,1
+SIM-0207,simulated,Education institutes,25,Inventory reconciliation,262,12.19,85.3,315.0,38894.0,10132.0,45.4,15897.0,5765.0,6.75,77.9,59.87,0
+SIM-0208,simulated,Professional services,140,Inventory reconciliation,640,12.04,86.1,379.0,64224.0,7388.0,110.5,44500.0,37112.0,1.73,593.4,23.13,1
+SIM-0209,simulated,Professional services,25,Invoice processing,282,9.98,87.9,375.0,58531.0,5699.0,41.2,16285.0,10585.0,5.53,117.0,42.67,1
+SIM-0210,simulated,Logistics,12,Inventory reconciliation,329,10.34,80.7,366.0,48293.0,9018.0,45.7,19316.0,10298.0,4.69,155.9,49.15,1
+SIM-0211,simulated,Healthcare clinics,12,Inventory reconciliation,251,12.35,84.3,338.0,35252.0,10394.0,43.5,16475.0,6081.0,5.8,107.0,63.02,1
+SIM-0212,simulated,Logistics,90,Sales reporting,33,36.18,93.1,446.0,41102.0,6777.0,18.5,8575.0,1797.0,22.87,-47.5,332.21,0
+SIM-0213,simulated,Manufacturing,25,Payroll and HR operations,261,14.9,81.1,453.0,32831.0,7796.0,52.6,24732.0,16936.0,1.94,519.0,49.75,1
+SIM-0214,simulated,Retail and trading,90,Payroll and HR operations,349,9.41,79.3,439.0,28519.0,5912.0,43.4,21188.0,15276.0,1.87,542.8,29.93,1
+SIM-0215,simulated,Healthcare clinics,18,Support ticket triage,445,5.23,68.9,334.0,45074.0,8575.0,26.7,12486.0,3911.0,11.52,4.1,40.23,0
+SIM-0216,simulated,Manufacturing,12,Lead follow-up and CRM,460,4.48,85.3,465.0,28044.0,4327.0,29.3,16603.0,12276.0,2.28,425.3,16.99,1
+SIM-0217,simulated,Healthcare clinics,60,Invoice processing,871,9.31,84.7,414.0,45103.0,8980.0,114.4,51484.0,42505.0,1.06,1030.9,17.27,1
+SIM-0218,simulated,Manufacturing,40,Lead follow-up and CRM,997,4.89,87.9,442.0,25534.0,6349.0,71.4,37828.0,31479.0,0.81,1379.4,9.67,1
+SIM-0219,simulated,Healthcare clinics,140,Payroll and HR operations,347,10.7,79.6,506.0,27542.0,5568.0,49.2,26894.0,21327.0,1.29,829.2,28.47,1
+SIM-0220,simulated,Logistics,60,Sales reporting,67,20.96,86.8,406.0,31288.0,6744.0,20.3,8776.0,2032.0,15.4,-22.1,160.72,0
+SIM-0221,simulated,Retail and trading,12,Support ticket triage,1959,3.63,61.2,313.0,48883.0,6795.0,72.6,38163.0,31367.0,1.56,670.0,9.06,1
+SIM-0222,simulated,Healthcare clinics,25,Sales reporting,77,28.48,87.4,392.0,35713.0,5279.0,31.9,13130.0,7850.0,4.55,163.8,122.67,1
+SIM-0223,simulated,Professional services,12,Invoice processing,727,5.9,86.2,281.0,36296.0,5890.0,61.6,20264.0,14374.0,2.53,375.2,14.22,1
+SIM-0224,simulated,Healthcare clinics,40,Payroll and HR operations,63,17.69,71.8,366.0,41773.0,9476.0,13.3,5234.0,-4242.0,,-221.9,286.47,0
+SIM-0225,simulated,Education institutes,25,Sales reporting,196,44.0,89.7,454.0,36519.0,7003.0,128.9,60242.0,53239.0,0.69,1649.4,57.14,1
+SIM-0226,simulated,Manufacturing,12,Sales reporting,187,40.0,87.7,391.0,15640.0,4422.0,109.4,44494.0,40071.0,0.39,2974.5,34.89,1
+SIM-0227,simulated,Education institutes,18,Support ticket triage,1530,5.45,64.4,440.0,35832.0,9098.0,89.6,51074.0,41976.0,0.85,1305.8,12.26,1
+SIM-0228,simulated,Retail and trading,40,Lead follow-up and CRM,1290,3.53,83.1,375.0,37146.0,5327.0,63.0,37672.0,32345.0,1.15,944.9,7.86,1
+SIM-0229,simulated,Healthcare clinics,90,Sales reporting,40,35.54,85.6,576.0,22416.0,6801.0,20.3,11917.0,5116.0,4.38,173.9,253.05,1
+SIM-0230,simulated,Retail and trading,8,Lead follow-up and CRM,340,3.39,68.7,307.0,27128.0,4669.0,13.2,5966.0,1297.0,20.91,-42.6,29.65,0
+SIM-0231,simulated,Logistics,18,Lead follow-up and CRM,317,5.3,86.2,313.0,44437.0,5686.0,24.1,10021.0,4334.0,10.25,17.0,34.36,0
+SIM-0232,simulated,Education institutes,8,Lead follow-up and CRM,214,5.88,81.2,399.0,27901.0,8903.0,17.0,8782.0,-121.0,,-105.2,64.6,0
+SIM-0233,simulated,Retail and trading,140,Lead follow-up and CRM,562,4.28,68.6,480.0,23588.0,7818.0,27.5,18084.0,10265.0,2.3,422.2,25.4,1
+SIM-0234,simulated,Manufacturing,60,Payroll and HR operations,289,12.48,86.5,367.0,38083.0,7681.0,52.0,20721.0,13040.0,2.92,310.9,43.44,1
+SIM-0235,simulated,Healthcare clinics,60,Lead follow-up and CRM,1053,4.75,85.6,407.0,48484.0,7349.0,71.4,34200.0,26851.0,1.81,564.6,12.64,1
+SIM-0236,simulated,Education institutes,60,Sales reporting,138,30.85,93.2,407.0,16085.0,5213.0,66.1,28447.0,23234.0,0.69,1633.3,50.97,1
+SIM-0237,simulated,Logistics,60,Invoice processing,345,8.04,87.8,354.0,33781.0,8815.0,40.6,16090.0,7275.0,4.64,158.5,38.4,1
+SIM-0238,simulated,Retail and trading,60,Lead follow-up and CRM,1379,3.92,76.0,331.0,38492.0,7589.0,68.5,30816.0,23227.0,1.66,624.1,10.3,1
+SIM-0239,simulated,Logistics,40,Support ticket triage,450,2.65,73.2,386.0,50606.0,9686.0,14.6,7880.0,-1806.0,,-142.8,42.23,0
+SIM-0240,simulated,Manufacturing,40,Lead follow-up and CRM,799,4.95,79.8,389.0,21997.0,5270.0,52.6,28100.0,22830.0,0.96,1145.4,11.14,1
+SIM-0241,simulated,Logistics,90,Support ticket triage,550,4.98,61.2,384.0,35042.0,4764.0,27.9,14518.0,9755.0,3.59,234.0,22.83,1
+SIM-0242,simulated,Logistics,140,Support ticket triage,1878,3.52,62.0,444.0,34081.0,6325.0,68.4,42941.0,36616.0,0.93,1189.3,7.87,1
+SIM-0243,simulated,Professional services,12,Payroll and HR operations,193,14.3,86.6,385.0,46669.0,6547.0,39.9,15928.0,9381.0,4.97,141.2,62.43,1
+SIM-0244,simulated,Healthcare clinics,18,Inventory reconciliation,369,10.57,75.0,376.0,33451.0,8729.0,48.7,20311.0,11582.0,2.89,315.5,41.64,1
+SIM-0245,simulated,Logistics,90,Support ticket triage,1438,5.21,61.8,445.0,34126.0,4256.0,77.1,45610.0,41355.0,0.83,1354.2,7.99,1
+SIM-0246,simulated,Education institutes,90,Invoice processing,306,7.44,81.1,379.0,40275.0,9525.0,30.8,12839.0,3314.0,12.15,-1.3,51.9,0
+SIM-0247,simulated,Retail and trading,40,Lead follow-up and CRM,947,6.06,74.8,378.0,48681.0,4532.0,71.5,33829.0,29296.0,1.66,622.2,12.13,1
+SIM-0248,simulated,Healthcare clinics,8,Payroll and HR operations,48,13.94,81.3,468.0,35606.0,5118.0,9.1,4468.0,-650.0,,-121.9,207.06,0
+SIM-0249,simulated,Healthcare clinics,40,Sales reporting,94,22.88,78.2,482.0,37056.0,7415.0,28.0,14397.0,6982.0,5.31,126.1,142.88,1
+SIM-0250,simulated,Logistics,40,Inventory reconciliation,255,9.31,72.6,387.0,66093.0,10065.0,28.7,12212.0,2146.0,30.8,-61.0,84.17,0
+SIM-0251,simulated,Professional services,40,Sales reporting,135,44.23,83.8,560.0,29304.0,6531.0,83.4,47972.0,41441.0,0.71,1597.0,79.35,1
+SIM-0252,simulated,Education institutes,25,Support ticket triage,1042,3.44,75.6,434.0,43049.0,8140.0,45.2,24847.0,16708.0,2.58,365.7,14.89,1
+SIM-0253,simulated,Professional services,140,Inventory reconciliation,513,9.03,75.7,368.0,46216.0,7868.0,58.4,24584.0,16716.0,2.76,334.0,30.2,1
+SIM-0254,simulated,Professional services,40,Payroll and HR operations,139,12.94,74.7,450.0,40774.0,4701.0,22.4,10549.0,5848.0,6.97,72.1,78.01,0
+SIM-0255,simulated,Retail and trading,40,Sales reporting,51,26.63,87.7,509.0,22885.0,4775.0,19.8,10630.0,5855.0,3.91,207.0,149.43,1
+SIM-0256,simulated,Healthcare clinics,60,Support ticket triage,1245,3.26,83.3,367.0,42210.0,8239.0,56.4,25243.0,17004.0,2.48,383.4,11.34,1
+SIM-0257,simulated,Education institutes,18,Payroll and HR operations,346,12.95,85.8,463.0,43512.0,9050.0,64.1,31055.0,22004.0,1.98,506.8,42.72,1
+SIM-0258,simulated,Manufacturing,25,Payroll and HR operations,60,8.51,80.2,434.0,45552.0,5213.0,6.8,3174.0,-2039.0,,-153.7,187.16,0
+SIM-0259,simulated,Healthcare clinics,25,Payroll and HR operations,57,16.89,68.3,391.0,52195.0,4529.0,11.0,4598.0,68.0,762.43,-98.4,228.11,0
+SIM-0260,simulated,Retail and trading,90,Sales reporting,41,44.27,91.1,561.0,41040.0,3897.0,27.5,15785.0,11888.0,3.45,247.6,196.0,1
+SIM-0261,simulated,Logistics,8,Inventory reconciliation,174,6.4,88.4,305.0,40117.0,7278.0,16.4,6190.0,-1087.0,,-132.5,69.02,0
+SIM-0262,simulated,Professional services,90,Support ticket triage,1908,5.61,63.7,337.0,25654.0,9724.0,113.7,49156.0,39432.0,0.65,1744.5,9.76,1
+SIM-0263,simulated,Healthcare clinics,12,Sales reporting,94,21.53,85.8,481.0,30817.0,3940.0,28.9,14540.0,10600.0,2.91,312.8,80.68,1
+SIM-0264,simulated,Logistics,90,Sales reporting,177,25.76,93.1,528.0,28840.0,3978.0,70.8,39072.0,35094.0,0.82,1360.2,38.72,1
+SIM-0265,simulated,Healthcare clinics,25,Sales reporting,180,35.47,76.8,555.0,30771.0,5713.0,81.7,46159.0,40445.0,0.76,1477.3,59.9,1
+SIM-0266,simulated,Manufacturing,90,Invoice processing,881,8.57,77.6,363.0,50371.0,8208.0,97.7,40270.0,32062.0,1.57,663.8,18.14,1
+SIM-0267,simulated,Retail and trading,60,Payroll and HR operations,252,9.39,85.1,328.0,31507.0,7067.0,33.5,11859.0,4792.0,6.57,82.5,45.21,0
+SIM-0268,simulated,Manufacturing,8,Payroll and HR operations,187,8.5,81.3,325.0,43763.0,6748.0,21.5,7681.0,933.0,46.91,-74.4,68.33,0
+SIM-0269,simulated,Healthcare clinics,18,Support ticket triage,1160,3.15,67.7,294.0,20138.0,9404.0,41.3,20371.0,10967.0,1.84,553.5,14.11,1
+SIM-0270,simulated,Logistics,90,Payroll and HR operations,174,9.41,85.7,395.0,25261.0,4687.0,23.4,10227.0,5540.0,4.56,163.2,45.55,1
+SIM-0271,simulated,Education institutes,40,Lead follow-up and CRM,943,6.2,75.5,429.0,42575.0,5654.0,73.6,36599.0,30945.0,1.38,772.2,12.93,1
+SIM-0272,simulated,Manufacturing,18,Support ticket triage,1384,4.09,61.8,388.0,38582.0,9051.0,58.3,30768.0,21717.0,1.78,575.5,14.34,1
+SIM-0273,simulated,Healthcare clinics,18,Support ticket triage,1651,3.61,62.5,386.0,25589.0,8583.0,62.1,34173.0,25590.0,1.0,1100.0,10.39,1
+SIM-0274,simulated,Logistics,18,Payroll and HR operations,187,15.77,68.2,398.0,40949.0,6149.0,33.5,13868.0,7718.0,5.31,126.2,74.97,1
+SIM-0275,simulated,Manufacturing,40,Sales reporting,137,24.35,79.3,604.0,23063.0,7390.0,44.1,27558.0,20168.0,1.14,949.4,85.69,1
+SIM-0276,simulated,Healthcare clinics,8,Inventory reconciliation,794,9.58,74.9,271.0,68929.0,8344.0,95.0,31089.0,22745.0,3.03,296.0,23.68,1
+SIM-0277,simulated,Healthcare clinics,140,Sales reporting,30,30.83,87.6,635.0,24891.0,6013.0,13.5,8852.0,2838.0,8.77,36.8,307.64,0
+SIM-0278,simulated,Retail and trading,18,Inventory reconciliation,672,12.17,86.5,332.0,58665.0,10301.0,117.9,42051.0,31751.0,1.85,549.5,26.12,1
+SIM-0279,simulated,Manufacturing,18,Payroll and HR operations,280,10.57,70.3,485.0,41833.0,8113.0,34.7,18087.0,9974.0,4.19,186.1,58.96,1
+SIM-0280,simulated,Logistics,8,Invoice processing,869,7.86,89.1,293.0,30099.0,5245.0,101.4,33271.0,28025.0,1.07,1017.3,10.01,1
+SIM-0281,simulated,Logistics,90,Sales reporting,64,33.64,83.4,609.0,23837.0,6015.0,29.9,18593.0,12578.0,1.9,533.2,149.95,1
+SIM-0282,simulated,Logistics,140,Payroll and HR operations,272,15.06,79.4,341.0,43179.0,8604.0,54.2,19692.0,11088.0,3.89,208.1,56.47,1
+SIM-0283,simulated,Education institutes,18,Payroll and HR operations,264,12.3,69.4,496.0,44396.0,8936.0,37.5,20156.0,11220.0,3.96,203.3,69.01,1
+SIM-0284,simulated,Manufacturing,140,Sales reporting,196,28.56,88.9,583.0,20686.0,6688.0,82.9,50247.0,43559.0,0.47,2426.9,48.27,1
+SIM-0285,simulated,Logistics,60,Support ticket triage,1137,2.63,70.1,329.0,36658.0,4002.0,35.0,18340.0,14338.0,2.56,369.4,8.85,1
+SIM-0286,simulated,Logistics,18,Inventory reconciliation,142,7.99,82.0,321.0,61769.0,5751.0,15.5,5941.0,190.0,324.69,-96.3,93.58,0
+SIM-0287,simulated,Professional services,25,Payroll and HR operations,90,11.36,80.0,517.0,32308.0,5986.0,13.6,7390.0,1404.0,23.01,-47.9,120.58,0
+SIM-0288,simulated,Logistics,40,Inventory reconciliation,256,10.09,78.5,385.0,54385.0,6887.0,33.8,13986.0,7099.0,7.66,56.6,56.81,0
+SIM-0289,simulated,Professional services,8,Invoice processing,875,5.77,91.2,405.0,49645.0,8620.0,76.7,35105.0,26485.0,1.87,540.2,15.99,1
+SIM-0290,simulated,Manufacturing,60,Support ticket triage,947,2.87,84.0,401.0,35133.0,7143.0,38.0,21204.0,14061.0,2.5,380.3,12.66,1
+SIM-0291,simulated,Retail and trading,40,Invoice processing,753,7.66,81.7,323.0,50517.0,6924.0,78.6,28050.0,21126.0,2.39,401.8,18.09,1
+SIM-0292,simulated,Logistics,8,Lead follow-up and CRM,292,3.97,79.2,308.0,35184.0,8760.0,15.3,8042.0,-718.0,,-124.5,50.53,0
+SIM-0293,simulated,Education institutes,25,Payroll and HR operations,330,10.03,72.1,485.0,37592.0,5669.0,39.8,20131.0,14461.0,2.6,361.6,37.01,1
+SIM-0294,simulated,Education institutes,25,Lead follow-up and CRM,682,3.1,83.5,442.0,27576.0,8373.0,29.4,19199.0,10826.0,2.55,371.1,18.74,1
+SIM-0295,simulated,Professional services,90,Lead follow-up and CRM,742,3.79,71.1,426.0,48988.0,4470.0,33.3,18273.0,13804.0,3.55,238.1,16.22,1
+SIM-0296,simulated,Education institutes,90,Payroll and HR operations,206,10.37,86.4,447.0,35279.0,4672.0,30.7,14773.0,10101.0,3.49,243.6,42.78,1
+SIM-0297,simulated,Healthcare clinics,60,Support ticket triage,350,4.28,78.5,281.0,52010.0,6218.0,19.6,8286.0,2068.0,25.15,-52.3,38.4,0
+SIM-0298,simulated,Healthcare clinics,8,Payroll and HR operations,229,15.74,72.1,320.0,46610.0,9481.0,43.3,15050.0,5569.0,8.37,43.4,80.95,0
+SIM-0299,simulated,Retail and trading,40,Support ticket triage,478,2.8,80.2,375.0,26981.0,7662.0,17.9,8988.0,1327.0,20.34,-41.0,25.85,0
+SIM-0300,simulated,Education institutes,8,Payroll and HR operations,238,16.26,85.5,370.0,33439.0,5036.0,55.1,21145.0,16110.0,2.08,478.1,38.45,1
+SIM-0301,simulated,Manufacturing,12,Invoice processing,466,6.9,86.4,377.0,37019.0,7185.0,46.3,20320.0,13135.0,2.82,325.8,25.51,1
+SIM-0302,simulated,Retail and trading,40,Lead follow-up and CRM,1308,5.65,83.4,330.0,39628.0,6915.0,102.7,41485.0,34570.0,1.15,946.9,9.37,1
+SIM-0303,simulated,Education institutes,18,Support ticket triage,1248,4.66,82.2,416.0,29985.0,6448.0,79.7,43638.0,37189.0,0.81,1388.3,8.72,1
+SIM-0304,simulated,Professional services,25,Invoice processing,268,6.42,86.0,378.0,35121.0,5246.0,24.7,10853.0,5607.0,6.26,91.6,35.44,0
+SIM-0305,simulated,Education institutes,140,Sales reporting,81,31.61,78.3,382.0,35059.0,5736.0,33.4,13487.0,7751.0,4.52,165.3,136.48,1
+SIM-0306,simulated,Education institutes,140,Inventory reconciliation,524,9.83,70.5,295.0,58160.0,5795.0,60.5,21347.0,15552.0,3.74,220.9,28.81,1
+SIM-0307,simulated,Education institutes,25,Inventory reconciliation,699,12.11,81.8,263.0,47722.0,9066.0,115.5,34575.0,25509.0,1.87,541.4,22.81,1
+SIM-0308,simulated,Retail and trading,40,Lead follow-up and CRM,1431,6.74,78.2,481.0,40454.0,8174.0,125.7,70244.0,62070.0,0.65,1741.2,10.32,1
+SIM-0309,simulated,Healthcare clinics,8,Payroll and HR operations,122,13.39,81.5,436.0,44708.0,7662.0,22.2,10036.0,2375.0,18.83,-36.3,114.59,0
+SIM-0310,simulated,Logistics,140,Inventory reconciliation,387,13.41,83.3,342.0,44257.0,10013.0,72.0,27704.0,17692.0,2.5,379.7,42.52,1
+SIM-0311,simulated,Professional services,140,Inventory reconciliation,165,7.04,80.8,331.0,35002.0,6410.0,15.6,6648.0,238.0,147.15,-91.8,69.94,0
+SIM-0312,simulated,Retail and trading,60,Payroll and HR operations,337,11.53,69.9,343.0,39207.0,6717.0,45.3,16802.0,10085.0,3.89,208.7,42.37,1
+SIM-0313,simulated,Manufacturing,90,Sales reporting,41,43.05,77.2,642.0,44435.0,7489.0,22.7,14813.0,7324.0,6.07,97.8,353.82,0
+SIM-0314,simulated,Logistics,40,Inventory reconciliation,553,13.7,77.6,322.0,51093.0,7568.0,97.9,35687.0,28119.0,1.82,560.4,27.57,1
+SIM-0315,simulated,Logistics,18,Inventory reconciliation,236,7.11,81.4,398.0,69191.0,6227.0,22.8,10053.0,3825.0,18.09,-33.7,62.41,0
+SIM-0316,simulated,Education institutes,40,Invoice processing,677,5.26,84.2,344.0,43274.0,9166.0,49.9,21539.0,12373.0,3.5,243.1,22.41,1
+SIM-0317,simulated,Manufacturing,90,Inventory reconciliation,558,12.29,78.7,260.0,69560.0,8156.0,89.9,25904.0,17747.0,3.92,206.2,31.78,1
+SIM-0318,simulated,Manufacturing,40,Support ticket triage,1944,5.04,83.2,321.0,49478.0,6777.0,135.7,56053.0,49276.0,1.0,1095.1,6.74,1
+SIM-0319,simulated,Retail and trading,140,Lead follow-up and CRM,1449,5.86,86.1,485.0,26607.0,7255.0,121.9,71358.0,64103.0,0.42,2791.1,7.6,1
+SIM-0320,simulated,Retail and trading,140,Inventory reconciliation,639,9.63,72.3,329.0,33723.0,7452.0,74.2,28629.0,21177.0,1.59,653.6,22.21,1
+SIM-0321,simulated,Manufacturing,90,Inventory reconciliation,210,8.41,74.2,400.0,64136.0,9925.0,21.8,10031.0,105.0,608.56,-98.0,98.04,0
+SIM-0322,simulated,Healthcare clinics,25,Support ticket triage,1823,4.47,61.0,304.0,52497.0,4705.0,82.9,31225.0,26520.0,1.98,506.2,8.16,1
+SIM-0323,simulated,Manufacturing,40,Invoice processing,268,9.86,89.4,349.0,29825.0,8387.0,39.4,15486.0,7099.0,4.2,185.6,45.36,1
+SIM-0324,simulated,Professional services,40,Invoice processing,854,9.58,81.1,312.0,40231.0,9365.0,110.6,37772.0,28407.0,1.42,747.3,18.37,1
+SIM-0325,simulated,Education institutes,90,Payroll and HR operations,147,12.13,77.1,459.0,47375.0,7609.0,22.9,11272.0,3663.0,12.93,-7.2,101.96,0
+SIM-0326,simulated,Professional services,60,Payroll and HR operations,48,13.36,84.3,447.0,43933.0,4568.0,9.0,4176.0,-392.0,,-110.7,203.32,0
+SIM-0327,simulated,Healthcare clinics,140,Support ticket triage,732,3.46,73.2,436.0,46316.0,5404.0,30.9,17565.0,12161.0,3.81,215.1,17.29,1
+SIM-0328,simulated,Professional services,8,Payroll and HR operations,269,13.93,85.8,464.0,42780.0,8349.0,53.6,26297.0,17949.0,2.38,403.5,51.63,1
+SIM-0329,simulated,Healthcare clinics,40,Payroll and HR operations,42,15.23,78.6,491.0,52197.0,5029.0,8.4,4352.0,-677.0,,-115.6,284.29,0
+SIM-0330,simulated,Logistics,140,Payroll and HR operations,68,12.35,81.2,419.0,30179.0,8746.0,11.4,5108.0,-3638.0,,-244.7,204.0,0
+SIM-0331,simulated,Retail and trading,140,Support ticket triage,808,3.18,76.3,438.0,30401.0,5325.0,32.7,19725.0,14400.0,2.11,468.4,12.74,1
+SIM-0332,simulated,Manufacturing,8,Support ticket triage,296,5.73,75.9,346.0,29046.0,6846.0,21.5,8811.0,1965.0,14.78,-18.8,41.23,0
+SIM-0333,simulated,Healthcare clinics,8,Lead follow-up and CRM,286,6.42,75.5,344.0,24696.0,6702.0,23.1,9792.0,3090.0,7.99,50.2,40.55,0
+SIM-0334,simulated,Professional services,90,Sales reporting,132,32.19,93.9,436.0,37021.0,4217.0,66.5,30422.0,26205.0,1.41,749.4,58.92,1
+SIM-0335,simulated,Healthcare clinics,25,Lead follow-up and CRM,786,4.44,85.1,414.0,39884.0,7437.0,49.5,26853.0,19416.0,2.05,484.2,16.08,1
+SIM-0336,simulated,Professional services,90,Lead follow-up and CRM,491,6.46,72.0,484.0,33973.0,5540.0,38.1,22932.0,17392.0,1.95,514.3,23.66,1
+SIM-0337,simulated,Manufacturing,90,Support ticket triage,1899,5.68,75.7,290.0,33465.0,8262.0,136.0,52379.0,44117.0,0.76,1482.0,7.69,1
+SIM-0338,simulated,Professional services,60,Lead follow-up and CRM,1398,3.14,81.7,401.0,20273.0,6864.0,59.7,34244.0,27380.0,0.74,1520.7,7.49,1
+SIM-0339,simulated,Retail and trading,90,Payroll and HR operations,104,9.13,81.6,398.0,48695.0,7435.0,12.9,5627.0,-1808.0,,-144.6,135.36,0
+SIM-0340,simulated,Education institutes,25,Payroll and HR operations,247,16.99,87.6,367.0,46178.0,7678.0,61.2,23523.0,15845.0,2.91,311.7,53.29,1
+SIM-0341,simulated,Education institutes,8,Support ticket triage,1750,5.14,76.8,324.0,41882.0,9554.0,115.3,47473.0,37919.0,1.1,986.5,9.7,1
+SIM-0342,simulated,Healthcare clinics,12,Inventory reconciliation,223,9.34,70.8,378.0,66874.0,9794.0,24.6,10521.0,727.0,91.97,-87.0,97.28,0
+SIM-0343,simulated,Manufacturing,60,Lead follow-up and CRM,631,5.51,77.9,355.0,28949.0,4583.0,45.1,19921.0,15338.0,1.89,535.8,14.24,1
+SIM-0344,simulated,Professional services,40,Sales reporting,129,29.36,88.4,647.0,37773.0,5748.0,55.8,37406.0,31658.0,1.19,905.7,78.02,1
+SIM-0345,simulated,Healthcare clinics,140,Inventory reconciliation,564,9.13,86.6,291.0,69113.0,5971.0,74.3,24227.0,18257.0,3.79,217.0,24.01,1
+SIM-0346,simulated,Education institutes,40,Inventory reconciliation,667,13.55,87.6,378.0,54423.0,9533.0,132.0,54158.0,44625.0,1.22,884.0,24.07,1
+SIM-0347,simulated,Logistics,60,Invoice processing,155,8.39,89.9,378.0,57170.0,7373.0,19.5,8292.0,919.0,62.22,-80.7,87.14,0
+SIM-0348,simulated,Education institutes,90,Invoice processing,424,5.42,78.6,342.0,36161.0,6814.0,30.1,11457.0,4644.0,7.79,54.1,29.48,0
+SIM-0349,simulated,Education institutes,60,Inventory reconciliation,728,6.78,77.0,389.0,61838.0,5118.0,63.3,30414.0,25296.0,2.44,390.9,18.32,1
+SIM-0350,simulated,Professional services,140,Support ticket triage,328,4.08,65.4,298.0,38377.0,6496.0,14.6,6865.0,369.0,103.96,-88.5,45.18,0
+SIM-0351,simulated,Education institutes,25,Payroll and HR operations,271,13.67,76.6,339.0,46694.0,4879.0,47.3,16868.0,11989.0,3.89,208.1,42.22,1
+SIM-0352,simulated,Professional services,18,Invoice processing,845,9.24,72.6,285.0,29043.0,7039.0,94.5,30462.0,23423.0,1.24,867.8,15.42,1
+SIM-0353,simulated,Manufacturing,60,Lead follow-up and CRM,454,3.32,71.0,347.0,32841.0,6250.0,17.8,11054.0,4804.0,6.84,75.5,27.87,0
+SIM-0354,simulated,Education institutes,140,Inventory reconciliation,389,6.83,76.9,383.0,60529.0,9261.0,34.0,16190.0,6929.0,8.74,37.4,47.85,0
+SIM-0355,simulated,Manufacturing,8,Payroll and HR operations,154,8.1,87.1,427.0,26404.0,8663.0,18.1,8331.0,-332.0,,-115.1,80.96,0
+SIM-0356,simulated,Manufacturing,8,Invoice processing,348,6.69,86.1,291.0,47733.0,5981.0,33.4,11872.0,5890.0,8.1,48.1,33.23,0
+SIM-0357,simulated,Manufacturing,140,Lead follow-up and CRM,366,4.12,86.4,309.0,43122.0,5824.0,21.7,9478.0,3654.0,11.8,1.7,29.79,0
+SIM-0358,simulated,Retail and trading,40,Payroll and HR operations,84,9.13,81.7,338.0,52546.0,8308.0,10.4,3807.0,-4501.0,,-202.8,184.82,0
+SIM-0359,simulated,Retail and trading,25,Sales reporting,163,35.25,88.5,566.0,33093.0,4548.0,84.7,48982.0,44435.0,0.74,1511.3,50.67,1
+SIM-0360,simulated,Logistics,140,Invoice processing,395,6.78,72.7,322.0,39876.0,8092.0,32.4,12329.0,4237.0,9.41,27.5,39.75,0
+SIM-0361,simulated,Education institutes,140,Inventory reconciliation,633,9.08,71.8,284.0,47458.0,7885.0,68.7,23551.0,15666.0,3.03,296.1,26.07,1
+SIM-0362,simulated,Healthcare clinics,90,Sales reporting,140,36.7,84.0,609.0,17485.0,6277.0,72.0,44923.0,38646.0,0.45,2552.3,65.75,1
+SIM-0363,simulated,Education institutes,12,Sales reporting,171,22.41,78.6,494.0,19736.0,5379.0,50.2,26563.0,21184.0,0.93,1188.0,52.23,1
+SIM-0364,simulated,Retail and trading,25,Sales reporting,144,29.82,84.7,412.0,15102.0,4012.0,60.6,26385.0,22373.0,0.68,1677.8,43.21,1
+SIM-0365,simulated,Education institutes,140,Sales reporting,125,42.51,82.4,649.0,26956.0,5024.0,72.9,48372.0,43348.0,0.62,1829.7,70.62,1
+SIM-0366,simulated,Logistics,60,Invoice processing,310,9.53,77.4,295.0,32004.0,5799.0,38.1,13117.0,7318.0,4.37,174.4,35.3,1
+SIM-0367,simulated,Professional services,25,Payroll and HR operations,272,12.59,85.1,349.0,39738.0,7548.0,48.6,17713.0,10165.0,3.91,207.0,46.91,1
+SIM-0368,simulated,Education institutes,60,Lead follow-up and CRM,321,3.81,76.8,466.0,41629.0,7186.0,15.7,10280.0,3094.0,13.45,-10.8,43.23,0
+SIM-0369,simulated,Healthcare clinics,8,Inventory reconciliation,126,9.81,81.7,398.0,53340.0,10323.0,16.8,7277.0,-3046.0,,-168.5,143.53,0
+SIM-0370,simulated,Healthcare clinics,60,Payroll and HR operations,116,13.16,83.1,327.0,40147.0,7635.0,21.1,7301.0,-334.0,,-110.0,113.94,0
+SIM-0371,simulated,Logistics,60,Payroll and HR operations,285,8.69,81.4,456.0,36509.0,5237.0,33.6,16172.0,10935.0,3.34,259.4,35.7,1
+SIM-0372,simulated,Retail and trading,40,Sales reporting,88,43.05,75.5,590.0,36666.0,6475.0,47.6,29025.0,22550.0,1.63,638.0,143.52,1
+SIM-0373,simulated,Healthcare clinics,60,Sales reporting,78,38.0,80.3,594.0,37849.0,4511.0,39.7,24023.0,19512.0,1.94,518.6,122.41,1
+SIM-0374,simulated,Professional services,60,Sales reporting,145,44.14,78.6,532.0,26503.0,4436.0,83.9,45936.0,41500.0,0.64,1779.0,58.29,1
+SIM-0375,simulated,Education institutes,90,Invoice processing,720,5.09,89.2,366.0,56943.0,8850.0,54.5,23732.0,14881.0,3.83,213.6,21.16,1
+SIM-0376,simulated,Professional services,25,Invoice processing,151,9.41,80.9,420.0,59313.0,5094.0,19.1,8716.0,3622.0,16.38,-26.7,82.2,0
+SIM-0377,simulated,Education institutes,140,Invoice processing,868,9.95,72.2,397.0,40819.0,6986.0,103.8,45437.0,38451.0,1.06,1030.4,16.59,1
+SIM-0378,simulated,Manufacturing,140,Payroll and HR operations,280,15.59,83.6,459.0,45068.0,6715.0,60.8,29157.0,22442.0,2.01,497.5,44.71,1
+SIM-0379,simulated,Retail and trading,140,Sales reporting,71,41.61,78.1,572.0,29930.0,7542.0,38.5,22777.0,15234.0,1.96,510.8,180.94,1
+SIM-0380,simulated,Retail and trading,25,Inventory reconciliation,714,8.54,84.1,271.0,34900.0,9617.0,85.5,26462.0,16845.0,2.07,479.2,20.85,1
+SIM-0381,simulated,Manufacturing,40,Lead follow-up and CRM,568,4.53,67.1,410.0,44403.0,4015.0,28.8,17354.0,13340.0,3.33,260.5,20.24,1
+SIM-0382,simulated,Retail and trading,12,Inventory reconciliation,120,6.06,70.4,276.0,57445.0,8023.0,8.5,3001.0,-5022.0,,-204.9,151.69,0
+SIM-0383,simulated,Professional services,40,Support ticket triage,967,5.92,70.7,449.0,26953.0,4100.0,67.4,36990.0,32890.0,0.82,1364.3,9.29,1
+SIM-0384,simulated,Healthcare clinics,140,Inventory reconciliation,381,7.58,77.4,295.0,30296.0,5439.0,37.3,13251.0,7812.0,3.88,209.4,26.99,1
+SIM-0385,simulated,Healthcare clinics,140,Invoice processing,173,8.29,88.6,393.0,57006.0,7636.0,21.2,8998.0,1362.0,41.86,-71.3,80.79,0
+SIM-0386,simulated,Professional services,60,Support ticket triage,717,2.82,75.4,392.0,50995.0,4344.0,25.4,15985.0,11641.0,4.38,173.9,15.9,1
+SIM-0387,simulated,Retail and trading,140,Inventory reconciliation,361,12.38,85.5,387.0,65455.0,6210.0,63.7,27026.0,20816.0,3.14,281.6,37.79,1
+SIM-0388,simulated,Professional services,60,Sales reporting,138,32.33,79.7,394.0,40271.0,3725.0,59.3,24478.0,20753.0,1.94,518.4,64.38,1
+SIM-0389,simulated,Logistics,90,Lead follow-up and CRM,677,5.59,86.8,485.0,32344.0,7829.0,54.8,29813.0,21984.0,1.47,715.6,17.91,1
+SIM-0390,simulated,Logistics,18,Invoice processing,737,7.04,82.0,326.0,30976.0,6174.0,70.9,27188.0,21014.0,1.47,714.1,14.49,1
+SIM-0391,simulated,Healthcare clinics,140,Sales reporting,134,23.83,76.3,559.0,33592.0,7139.0,40.6,24119.0,16980.0,1.98,506.6,97.21,1
+SIM-0392,simulated,Retail and trading,140,Support ticket triage,872,3.94,73.1,399.0,41340.0,4957.0,41.9,21044.0,16087.0,2.57,367.0,13.17,1
+SIM-0393,simulated,Logistics,12,Inventory reconciliation,525,11.38,81.7,344.0,60193.0,7165.0,81.3,30686.0,23520.0,2.56,368.9,28.41,1
+SIM-0394,simulated,Healthcare clinics,18,Payroll and HR operations,321,10.99,75.8,372.0,35768.0,5678.0,44.5,18113.0,12435.0,2.88,317.2,35.59,1
+SIM-0395,simulated,Healthcare clinics,8,Support ticket triage,1398,5.51,77.9,406.0,39761.0,6233.0,100.0,46627.0,40394.0,0.98,1119.1,8.77,1
+SIM-0396,simulated,Logistics,140,Payroll and HR operations,144,17.22,82.4,465.0,40365.0,6520.0,34.0,16513.0,9994.0,4.04,197.1,83.32,1
+SIM-0397,simulated,Healthcare clinics,140,Sales reporting,181,31.4,90.7,601.0,32972.0,3526.0,85.9,52839.0,49313.0,0.67,1694.7,38.22,1
+SIM-0398,simulated,Healthcare clinics,12,Support ticket triage,804,3.38,70.6,435.0,49512.0,6587.0,32.0,20439.0,13851.0,3.57,235.7,18.88,1
+SIM-0399,simulated,Healthcare clinics,140,Sales reporting,45,34.63,81.2,626.0,27358.0,5232.0,21.1,13530.0,8297.0,3.3,263.9,205.61,1
+SIM-0400,simulated,Retail and trading,8,Inventory reconciliation,523,6.28,74.8,286.0,33518.0,6424.0,41.0,14480.0,8056.0,4.16,188.4,23.55,1
+SIM-0401,simulated,Manufacturing,40,Payroll and HR operations,178,13.51,82.0,474.0,27120.0,6464.0,32.9,16491.0,10027.0,2.7,343.7,59.75,1
+SIM-0402,simulated,Logistics,90,Support ticket triage,1168,5.58,83.5,444.0,49714.0,4579.0,90.7,48389.0,43810.0,1.13,957.5,8.94,1
+SIM-0403,simulated,Retail and trading,40,Inventory reconciliation,207,11.51,71.7,326.0,40911.0,5029.0,28.5,10742.0,5713.0,7.16,67.6,56.84,0
+SIM-0404,simulated,Education institutes,40,Sales reporting,179,35.7,90.2,438.0,41823.0,4413.0,96.1,43225.0,38813.0,1.08,1013.6,48.91,1
+SIM-0405,simulated,Education institutes,12,Payroll and HR operations,298,9.2,77.8,490.0,51426.0,7918.0,35.5,18238.0,10321.0,4.98,140.8,52.64,1
+SIM-0406,simulated,Manufacturing,25,Sales reporting,62,39.99,78.7,448.0,18037.0,7743.0,32.5,15011.0,7268.0,2.48,383.5,189.51,1
+SIM-0407,simulated,Manufacturing,90,Sales reporting,92,24.32,75.6,540.0,24852.0,5002.0,28.2,15990.0,10988.0,2.26,430.6,101.7,1
+SIM-0408,simulated,Logistics,18,Sales reporting,198,29.12,81.6,475.0,16005.0,5728.0,78.4,39366.0,33639.0,0.48,2422.1,43.7,1
+SIM-0409,simulated,Retail and trading,8,Lead follow-up and CRM,1216,4.54,76.0,411.0,46396.0,7989.0,69.9,42953.0,34964.0,1.33,804.3,12.83,1
+SIM-0410,simulated,Professional services,25,Lead follow-up and CRM,244,4.59,69.9,366.0,20440.0,6695.0,13.1,6180.0,-515.0,,-130.2,49.25,0
+SIM-0411,simulated,Education institutes,18,Inventory reconciliation,439,9.56,75.3,286.0,61099.0,7201.0,52.7,17862.0,10660.0,5.73,109.4,37.19,1
+SIM-0412,simulated,Healthcare clinics,12,Lead follow-up and CRM,1357,3.69,76.9,443.0,37089.0,6907.0,64.1,37862.0,30955.0,1.2,901.6,9.58,1
+SIM-0413,simulated,Logistics,8,Inventory reconciliation,793,13.62,81.3,382.0,65405.0,9107.0,146.3,61953.0,52846.0,1.24,869.6,22.59,1
+SIM-0414,simulated,Logistics,18,Inventory reconciliation,309,7.53,86.3,315.0,38453.0,7325.0,33.5,13223.0,5898.0,6.52,84.1,39.49,0
+SIM-0415,simulated,Education institutes,140,Payroll and HR operations,344,14.75,75.0,435.0,52043.0,7272.0,63.4,29101.0,21829.0,2.38,403.3,45.0,1
+SIM-0416,simulated,Healthcare clinics,18,Lead follow-up and CRM,1265,6.26,77.1,334.0,48359.0,7900.0,101.7,46357.0,38457.0,1.26,854.3,12.24,1
+SIM-0417,simulated,Manufacturing,8,Invoice processing,873,5.28,80.2,313.0,31376.0,5430.0,61.6,24698.0,19268.0,1.63,636.9,11.5,1
+SIM-0418,simulated,Manufacturing,12,Support ticket triage,1454,3.91,66.4,380.0,45732.0,8753.0,63.0,29266.0,20513.0,2.23,438.3,13.01,1
+SIM-0419,simulated,Logistics,40,Sales reporting,93,29.29,84.8,562.0,31445.0,4181.0,38.5,22574.0,18393.0,1.71,601.9,86.29,1
+SIM-0420,simulated,Education institutes,18,Sales reporting,190,27.33,83.4,446.0,29158.0,5223.0,72.2,33925.0,28702.0,1.02,1081.2,48.3,1
+SIM-0421,simulated,Education institutes,40,Support ticket triage,402,3.83,69.6,363.0,25399.0,9376.0,17.9,9024.0,-352.0,,-116.6,41.07,0
+SIM-0422,simulated,Manufacturing,18,Lead follow-up and CRM,870,6.9,87.5,330.0,41322.0,8704.0,87.5,34881.0,26178.0,1.58,660.2,15.95,1
+SIM-0423,simulated,Retail and trading,40,Lead follow-up and CRM,774,6.19,68.2,390.0,38644.0,7605.0,54.4,29364.0,21759.0,1.78,575.7,20.51,1
+SIM-0424,simulated,Professional services,90,Invoice processing,867,7.84,76.8,408.0,57130.0,6945.0,87.0,40533.0,33589.0,1.7,605.5,17.57,1
+SIM-0425,simulated,Logistics,90,Payroll and HR operations,344,8.77,80.7,478.0,51111.0,8974.0,40.6,20743.0,11769.0,4.34,176.3,47.67,1
+SIM-0426,simulated,Education institutes,25,Inventory reconciliation,756,6.35,75.7,270.0,47172.0,6562.0,60.6,20242.0,13680.0,3.45,248.0,18.33,1
+SIM-0427,simulated,Retail and trading,18,Payroll and HR operations,208,12.74,78.6,439.0,29609.0,7581.0,34.7,15973.0,8391.0,3.53,240.1,61.49,1
+SIM-0428,simulated,Retail and trading,40,Payroll and HR operations,152,16.99,72.4,486.0,45384.0,7544.0,31.2,15599.0,8055.0,5.63,113.0,102.86,1
+SIM-0429,simulated,Healthcare clinics,8,Inventory reconciliation,508,13.53,80.0,344.0,52070.0,5398.0,91.6,35220.0,29822.0,1.75,587.3,23.97,1
+SIM-0430,simulated,Professional services,90,Support ticket triage,955,3.63,78.6,315.0,30566.0,5251.0,45.4,20999.0,15748.0,1.94,518.3,10.39,1
+SIM-0431,simulated,Professional services,60,Support ticket triage,1317,5.67,61.8,401.0,43117.0,4944.0,76.9,35993.0,31048.0,1.39,764.1,10.49,1
+SIM-0432,simulated,Education institutes,140,Payroll and HR operations,49,10.71,82.5,390.0,52424.0,5987.0,7.2,3102.0,-2885.0,,-166.0,256.32,0
+SIM-0433,simulated,Retail and trading,40,Sales reporting,64,31.77,89.7,496.0,17483.0,3575.0,30.4,15593.0,12018.0,1.45,724.9,87.69,1
+SIM-0434,simulated,Manufacturing,140,Support ticket triage,494,5.0,69.9,348.0,39819.0,7085.0,28.8,12153.0,5068.0,7.86,52.7,30.11,0
+SIM-0435,simulated,Logistics,25,Sales reporting,146,29.52,90.5,594.0,39056.0,5474.0,65.0,39358.0,33884.0,1.15,941.1,66.06,1
+SIM-0436,simulated,Logistics,90,Support ticket triage,1478,3.11,66.0,418.0,38093.0,5774.0,50.6,27918.0,22143.0,1.72,597.6,9.17,1
+SIM-0437,simulated,Logistics,60,Invoice processing,535,7.55,80.1,413.0,42454.0,6842.0,53.9,24017.0,17175.0,2.47,385.5,24.22,1
+SIM-0438,simulated,Education institutes,40,Payroll and HR operations,202,15.57,87.5,485.0,36424.0,5282.0,45.9,23415.0,18133.0,2.01,497.4,47.08,1
+SIM-0439,simulated,Professional services,18,Inventory reconciliation,466,10.12,75.3,316.0,43997.0,8437.0,59.1,22945.0,14508.0,3.03,295.7,34.51,1
+SIM-0440,simulated,Healthcare clinics,18,Lead follow-up and CRM,264,4.64,75.5,418.0,34087.0,8308.0,15.4,8189.0,-119.0,,-104.2,55.94,0
+SIM-0441,simulated,Retail and trading,60,Payroll and HR operations,311,14.43,80.4,354.0,44322.0,8535.0,60.1,22531.0,13997.0,3.17,279.0,48.89,1
+SIM-0442,simulated,Manufacturing,40,Inventory reconciliation,420,11.19,78.9,311.0,43974.0,9058.0,61.8,22008.0,12950.0,3.4,253.4,38.39,1
+SIM-0443,simulated,Logistics,90,Invoice processing,420,7.23,82.6,290.0,57341.0,5057.0,41.8,14901.0,9844.0,5.83,106.0,28.36,1
+SIM-0444,simulated,Logistics,60,Lead follow-up and CRM,1042,4.97,65.9,388.0,21757.0,6592.0,56.8,28735.0,22143.0,0.98,1121.3,12.24,1
+SIM-0445,simulated,Professional services,140,Lead follow-up and CRM,220,4.1,74.5,463.0,22255.0,8235.0,11.2,6296.0,-1939.0,,-204.5,61.58,0
+SIM-0446,simulated,Professional services,12,Lead follow-up and CRM,308,3.35,72.7,347.0,29355.0,8344.0,12.5,7480.0,-864.0,,-135.3,48.17,0
+SIM-0447,simulated,Retail and trading,60,Invoice processing,725,8.94,82.4,415.0,56746.0,9551.0,89.0,41380.0,31830.0,1.78,573.1,23.89,1
+SIM-0448,simulated,Healthcare clinics,8,Payroll and HR operations,68,9.46,76.4,509.0,43036.0,8695.0,8.2,4555.0,-4140.0,,-215.4,236.3,0
+SIM-0449,simulated,Retail and trading,60,Lead follow-up and CRM,1100,3.19,76.7,347.0,37223.0,8982.0,44.9,21093.0,12111.0,3.07,290.4,14.32,1
+SIM-0450,simulated,Manufacturing,8,Sales reporting,83,35.07,78.3,554.0,41190.0,7505.0,38.0,21785.0,14281.0,2.88,316.0,168.33,1
+SIM-0451,simulated,Logistics,60,Invoice processing,530,9.81,85.9,286.0,50271.0,8306.0,74.4,23421.0,15114.0,3.33,260.8,27.46,1
+SIM-0452,simulated,Professional services,25,Invoice processing,830,7.02,73.2,351.0,45975.0,9435.0,71.0,29383.0,19949.0,2.3,420.7,21.85,1
+SIM-0453,simulated,Education institutes,12,Sales reporting,153,24.02,88.9,568.0,34424.0,7748.0,54.5,32381.0,24633.0,1.4,758.7,78.03,1
+SIM-0454,simulated,Professional services,25,Support ticket triage,1915,4.2,62.8,290.0,29959.0,7475.0,84.3,37119.0,29644.0,1.01,1087.4,8.29,1
+SIM-0455,simulated,Retail and trading,25,Payroll and HR operations,288,9.34,87.4,377.0,41532.0,7785.0,39.2,16278.0,8493.0,4.89,145.4,44.69,1
+SIM-0456,simulated,Retail and trading,140,Sales reporting,140,42.4,94.0,471.0,34787.0,6394.0,93.0,44998.0,38604.0,0.9,1231.7,70.59,1
+SIM-0457,simulated,Retail and trading,60,Invoice processing,178,6.69,73.8,288.0,53823.0,7420.0,14.7,5047.0,-2373.0,,-152.9,90.59,0
+SIM-0458,simulated,Professional services,18,Payroll and HR operations,75,15.15,75.1,456.0,37702.0,7543.0,14.2,6864.0,-679.0,,-121.6,189.6,0
+SIM-0459,simulated,Logistics,40,Inventory reconciliation,143,10.44,73.3,352.0,32407.0,5868.0,18.2,7302.0,1434.0,22.6,-46.9,81.73,0
+SIM-0460,simulated,Retail and trading,18,Invoice processing,514,5.7,81.3,393.0,34820.0,6925.0,39.7,18328.0,11403.0,3.05,293.0,23.51,1
+SIM-0461,simulated,Manufacturing,60,Payroll and HR operations,111,17.19,70.6,467.0,48610.0,7859.0,22.5,11076.0,3217.0,15.11,-20.6,151.92,0
+SIM-0462,simulated,Education institutes,12,Payroll and HR operations,312,12.78,86.1,335.0,37586.0,5808.0,57.2,20496.0,14688.0,2.56,368.9,33.29,1
+SIM-0463,simulated,Education institutes,60,Invoice processing,825,5.39,89.7,409.0,58996.0,5718.0,66.5,30372.0,24654.0,2.39,401.5,14.37,1
+SIM-0464,simulated,Healthcare clinics,40,Support ticket triage,1884,3.1,73.3,281.0,50018.0,8192.0,71.3,27672.0,19480.0,2.57,367.4,8.96,1
+SIM-0465,simulated,Manufacturing,25,Sales reporting,198,23.35,83.2,493.0,17003.0,5819.0,64.1,33004.0,27185.0,0.63,1818.6,43.9,1
+SIM-0466,simulated,Healthcare clinics,12,Lead follow-up and CRM,296,3.24,71.7,355.0,38100.0,8157.0,11.5,6895.0,-1262.0,,-139.8,53.38,0
+SIM-0467,simulated,Manufacturing,60,Support ticket triage,1655,5.06,68.5,406.0,30692.0,5186.0,95.6,50949.0,45763.0,0.67,1689.3,6.83,1
+SIM-0468,simulated,Healthcare clinics,90,Payroll and HR operations,308,16.64,71.9,440.0,40859.0,7472.0,61.4,28017.0,20546.0,1.99,503.4,49.1,1
+SIM-0469,simulated,Education institutes,60,Payroll and HR operations,212,13.39,85.7,325.0,46314.0,7980.0,40.5,13748.0,5768.0,8.03,49.5,65.2,0
+SIM-0470,simulated,Healthcare clinics,8,Sales reporting,198,42.18,81.6,512.0,22221.0,4231.0,113.6,59351.0,55120.0,0.4,2876.6,37.64,1
+SIM-0471,simulated,Professional services,8,Support ticket triage,1622,3.41,66.9,414.0,36989.0,9750.0,61.7,34535.0,24785.0,1.49,704.1,11.82,1
+SIM-0472,simulated,Retail and trading,40,Invoice processing,365,6.51,86.3,376.0,26949.0,8465.0,34.2,14928.0,6464.0,4.17,187.8,33.99,1
+SIM-0473,simulated,Retail and trading,90,Inventory reconciliation,681,11.1,87.9,266.0,34844.0,10212.0,110.7,33867.0,23655.0,1.47,714.7,21.92,1
+SIM-0474,simulated,Logistics,18,Support ticket triage,547,4.38,84.8,324.0,46239.0,6755.0,33.9,13845.0,7090.0,6.52,84.0,22.86,0
+SIM-0475,simulated,Retail and trading,60,Sales reporting,135,43.26,82.1,554.0,28016.0,7030.0,79.9,45481.0,38451.0,0.73,1547.0,84.48,1
+SIM-0476,simulated,Healthcare clinics,90,Lead follow-up and CRM,1165,5.08,72.2,498.0,45132.0,4100.0,71.2,48058.0,43958.0,1.03,1068.8,9.35,1
+SIM-0477,simulated,Healthcare clinics,60,Invoice processing,278,8.29,81.7,387.0,44455.0,7383.0,31.4,13316.0,5933.0,7.49,60.1,48.84,0
+SIM-0478,simulated,Education institutes,8,Payroll and HR operations,265,14.66,82.9,405.0,46440.0,5748.0,53.7,22917.0,17169.0,2.7,343.6,43.76,1
+SIM-0479,simulated,Education institutes,40,Sales reporting,53,21.38,93.4,593.0,16384.0,4317.0,17.6,10731.0,6413.0,2.55,369.7,114.79,1
+SIM-0480,simulated,Professional services,25,Lead follow-up and CRM,1478,4.67,86.4,303.0,43704.0,4252.0,99.3,39761.0,35509.0,1.23,875.0,6.18,1

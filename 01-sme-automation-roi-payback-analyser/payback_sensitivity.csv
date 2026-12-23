@@ -1,0 +1,13 @@
+data_type,coverage_shock_pp,wage_shock_pct,median_payback_months,share_payback_under_6m_pct
+simulated,-15,-20,3.59,55.6
+simulated,-15,0,2.85,64.6
+simulated,-15,20,2.34,71.2
+simulated,-10,-20,3.29,60.0
+simulated,-10,0,2.65,68.3
+simulated,-10,20,2.24,74.2
+simulated,0,-20,2.85,64.2
+simulated,0,0,2.32,72.5
+simulated,0,20,1.95,78.5
+simulated,10,-20,2.59,70.0
+simulated,10,0,2.08,77.1
+simulated,10,20,1.73,81.5

@@ -1,0 +1,5 @@
+data_type,scenario,median_time_to_value_days,share_go_live_within_45d_pct,revenue_pulled_forward_inr,avg_days_saved
+simulated,Baseline (simulated),46.0,48.1,0.0,0
+simulated,Data-access checklist only,42.1,60.7,471473.0,4.2
+simulated,Standard connector library only,43.5,55.7,375465.0,3.3
+simulated,Full implementation playbook,38.2,76.9,992287.0,8.8

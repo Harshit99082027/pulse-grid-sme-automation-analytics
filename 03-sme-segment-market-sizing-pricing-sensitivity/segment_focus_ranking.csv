@@ -1,0 +1,7 @@
+focus_rank,data_type,segment,simulated_sme_count,tam_inr_crore_per_year,sam_inr_crore_per_year,som_3yr_firms,som_3yr_arr_inr_crore
+1,simulated,Retail and trading,189730,1138.2,476.0,786,4.72
+2,simulated,Professional services,116030,696.0,456.9,723,4.34
+3,simulated,Manufacturing,91816,550.8,263.9,494,2.97
+4,simulated,Logistics,47460,284.8,144.7,265,1.6
+5,simulated,Healthcare clinics,64347,386.0,146.1,221,1.33
+6,simulated,Education institutes,58174,348.9,156.9,199,1.2

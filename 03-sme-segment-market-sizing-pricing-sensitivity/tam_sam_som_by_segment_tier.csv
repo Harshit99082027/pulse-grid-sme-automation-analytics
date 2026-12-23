@@ -1,0 +1,19 @@
+data_type,segment,city_tier,simulated_sme_count,digital_readiness_pct,tam_inr_crore_per_year,sam_firms,sam_inr_crore_per_year,som_3yr_firms,som_3yr_arr_inr_crore,pain_intensity_1_to_5
+simulated,Retail and trading,Tier 1 metros,87098,48.3,522.5,42068,252.4,426,2.56,4.2
+simulated,Retail and trading,Tier 2 cities,64531,39.9,387.1,25748,154.5,252,1.51,4.2
+simulated,Retail and trading,Tier 3 and smaller,38101,30.2,228.6,11522,69.1,108,0.65,4.2
+simulated,Manufacturing,Tier 1 metros,42953,55.2,257.7,23710,142.2,272,1.63,4.5
+simulated,Manufacturing,Tier 2 cities,30827,45.6,184.9,14057,84.3,156,0.94,4.5
+simulated,Manufacturing,Tier 3 and smaller,18036,34.6,108.2,6233,37.4,66,0.4,4.5
+simulated,Professional services,Tier 1 metros,53202,75.9,319.1,40380,242.2,397,2.38,3.8
+simulated,Professional services,Tier 2 cities,39107,62.7,234.6,24520,147.1,228,1.37,3.8
+simulated,Professional services,Tier 3 and smaller,23721,47.5,142.3,11272,67.6,98,0.59,3.8
+simulated,Healthcare clinics,Tier 1 metros,29667,43.7,178.0,12964,77.8,120,0.72,4.0
+simulated,Healthcare clinics,Tier 2 cities,21657,36.1,129.9,7818,46.9,70,0.42,4.0
+simulated,Healthcare clinics,Tier 3 and smaller,13023,27.4,78.1,3563,21.4,31,0.19,4.0
+simulated,Logistics,Tier 1 metros,22180,58.6,133.1,13009,78.0,146,0.88,4.4
+simulated,Logistics,Tier 2 cities,15733,48.4,94.4,7623,45.7,83,0.5,4.4
+simulated,Logistics,Tier 3 and smaller,9547,36.7,57.3,3506,21.0,36,0.22,4.4
+simulated,Education institutes,Tier 1 metros,27420,51.7,164.5,14190,85.1,111,0.67,3.5
+simulated,Education institutes,Tier 2 cities,19361,42.8,116.1,8277,49.7,62,0.37,3.5
+simulated,Education institutes,Tier 3 and smaller,11393,32.4,68.3,3691,22.1,26,0.16,3.5

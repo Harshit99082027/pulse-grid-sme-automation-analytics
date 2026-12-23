@@ -1,0 +1,7 @@
+priority_rank,data_type,use_case,simulated_clients,median_hours_saved_per_month,median_net_monthly_saving_inr,median_payback_months,median_roi_12m_pct,median_cost_per_automated_workflow_inr,share_payback_under_6m_pct
+1,simulated,Sales reporting,87,54.5,22078.0,1.45,727.7,79.35,89.7
+2,simulated,Lead follow-up and CRM,75,44.9,17392.0,1.81,514.3,17.18,73.3
+3,simulated,Support ticket triage,81,54.7,17909.0,1.89,518.3,12.11,82.7
+4,simulated,Inventory reconciliation,80,59.6,13413.0,3.03,234.4,32.44,63.8
+5,simulated,Invoice processing,75,47.3,12599.0,3.17,243.6,25.51,66.7
+6,simulated,Payroll and HR operations,82,34.4,8396.0,3.89,149.2,62.0,56.1

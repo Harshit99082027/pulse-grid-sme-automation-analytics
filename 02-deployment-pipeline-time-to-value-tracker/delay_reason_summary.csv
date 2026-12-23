@@ -1,0 +1,7 @@
+data_type,primary_delay_reason,simulated_deployments,share_pct,median_time_to_value_days,median_adoption_30d_pct
+simulated,Client data access pending,133,31.7,49,81.5
+simulated,Third-party API or tool limits,80,19.0,48.5,79.7
+simulated,Client approver unavailable,58,13.8,48.0,83.2
+simulated,Internal implementation queue,50,11.9,43.5,83.3
+simulated,Scope change mid-build,59,14.0,42,81.4
+simulated,No material delay,40,9.5,41.0,83.1
